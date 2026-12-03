@@ -1,238 +1,238 @@
 {
-  "generated_at": "2026-12-02T14:48:43.801294+05:30",
-  "target_date": "2026-11-26",
+  "generated_at": "2026-12-03T19:33:52.199831+05:30",
+  "target_date": "2026-12-04",
   "picks": [
     {
       "rank": 1,
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank",
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
       "exchange": "NSE",
-      "ref_close": 1640.0,
-      "exp_ret_pct": 0.81,
-      "exp_close": 1653.28,
-      "target_price": 1659.93,
-      "stop_price": 1620.07,
-      "p_up": 0.7,
-      "quant_score": 0.7109,
+      "ref_close": 1091.1,
+      "exp_ret_pct": 0.732,
+      "exp_close": 1099.08,
+      "target_price": 1104.94,
+      "stop_price": 1077.26,
+      "p_up": 0.673,
+      "quant_score": 0.5618,
       "news_score": 0.6,
-      "combined": 0.6666,
-      "catalyst": "management",
-      "news_summary": "ICICI Bank sees positive news from investor meet and management ratings.",
+      "combined": 0.5771,
+      "catalyst": "order win",
+      "news_summary": "Bajaj Finance secures additional funding through bond allotments, likely stabilizing stock price.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.43,
+      "atr_pct": 2.536,
       "headlines": [
         {
-          "title": "ICICI Bank schedules investor meet with Macquarie for Dec 1, 2026 - scanx.trade",
-          "source": "scanx.trade",
-          "published": "2026-11-25T08:22:43+00:00"
+          "title": "Bajaj Finance allots \u20b91,156 crore in secured debentures - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T07:55:54+00:00"
         },
         {
-          "title": "PL Capital Raises Nifty Target To 28,561: Amnish Aggarwal Names 18 Stocks For The Next Rally - NDTV Profit",
-          "source": "NDTV Profit",
-          "published": "2026-11-25T08:18:48+00:00"
+          "title": "Bajaj Finance NCD Allotment Rs 1,156 Crore December 2026 - Kalkine India",
+          "source": "Kalkine India",
+          "published": "2026-12-03T07:43:00+00:00"
         },
         {
-          "title": "stock insights tata steel pb fintech it ril hdfc icici bank - Zee Business",
-          "source": "Zee Business",
-          "published": "2026-11-25T07:51:01+00:00"
+          "title": "India new issue-Bajaj Finance accepts bids for 10-year bonds, bankers say - marketscreener.com",
+          "source": "marketscreener.com",
+          "published": "2026-12-03T07:04:19+00:00"
         },
         {
-          "title": "ICICI Bank shares hit \u20b91,650, 6th gain in 7 days - NewsBytes",
-          "source": "NewsBytes",
-          "published": "2026-11-25T07:27:21+00:00"
+          "title": "Bajaj Finance (NSE:BAJFINANCE) Gets Final Approvals for Euro MTN Programme - Kalkine India",
+          "source": "Kalkine India",
+          "published": "2026-12-03T06:32:00+00:00"
         },
         {
-          "title": "ICICI Bank shares at record high \u2014 Here's why JPMorgan rates it its top pick - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-11-25T06:49:36+00:00"
+          "title": "Stocks to watch on Thursday, December 3: Jio Platforms, BSE, Eternal, NTPC, Bajaj Finance, BPCL and more - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T03:47:45+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 2,
-      "symbol": "CIPLA",
-      "name": "Cipla",
+      "symbol": "TRENT",
+      "name": "Trent",
       "exchange": "NSE",
-      "ref_close": 1433.2,
-      "exp_ret_pct": 0.568,
-      "exp_close": 1441.34,
-      "target_price": 1445.95,
-      "stop_price": 1420.45,
-      "p_up": 0.692,
-      "quant_score": 0.664,
-      "news_score": 0.6,
-      "combined": 0.6384,
-      "catalyst": "regulatory",
-      "news_summary": "Cipla shares likely to rise due to FDA approval for generic asthma drug",
+      "ref_close": 3445.0,
+      "exp_ret_pct": 0.643,
+      "exp_close": 3467.16,
+      "target_price": 3488.19,
+      "stop_price": 3401.81,
+      "p_up": 0.654,
+      "quant_score": 0.5886,
+      "news_score": 0.4,
+      "combined": 0.5132,
+      "catalyst": "market_guide",
+      "news_summary": "Trent expected to see moderate gains due to positive market sentiment and upcoming analyst meeting.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.779,
+      "atr_pct": 2.507,
       "headlines": [
         {
-          "title": "Cipla shares rise after FDA approves generic 'Flovent HFA' inhaler - NewsBytes",
-          "source": "NewsBytes",
-          "published": "2026-11-25T07:27:21+00:00"
+          "title": "Trent Ltd schedules analyst meet with Bajaj Mutual Fund on Dec 10 - scanx.trade",
+          "source": "scanx.trade",
+          "published": "2026-12-03T12:29:51+00:00"
         },
         {
-          "title": "Cipla Ltd. is Rated Hold by MarketsMOJO - MarketsMojo",
-          "source": "MarketsMojo",
-          "published": "2026-11-25T06:58:06+00:00"
+          "title": "Sensex Today Trades Flat | Nifty Below 25,650 | Trent & Tech Mahindra Top Losers - Equitymaster",
+          "source": "Equitymaster",
+          "published": "2026-12-03T04:43:51+00:00"
         },
         {
-          "title": "Cipla shares rise 3% after USFDA nod for asthma treatment drug - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-11-25T06:48:45+00:00"
+          "title": "Severn Trent stock reports 12,982 shares issued under Sharesave - AD HOC NEWS",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-02T23:54:59+00:00"
         },
         {
-          "title": "Cipla Gets USFDA Approval for First Generic Version of Flovent HFA Asthma Drug in Two Strengths - Kotak Neo",
-          "source": "Kotak Neo",
-          "published": "2026-11-25T06:10:07+00:00"
+          "title": "Trent Share Price - Upstox",
+          "source": "Upstox",
+          "published": "2026-12-02T19:56:57+00:00"
         },
         {
-          "title": "Nearly Debt-Free Pharma Stock with Over 20% FII Holding Gains on US Launch of Generic Flovent Asthma Inhaler - Dalal Street Investment Journal",
-          "source": "Dalal Street Investment Journal",
-          "published": "2026-11-25T04:45:59+00:00"
+          "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-02T15:48:24+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 3,
-      "symbol": "INDIGO",
-      "name": "InterGlobe Aviation IndiGo",
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports",
       "exchange": "NSE",
-      "ref_close": 5720.0,
-      "exp_ret_pct": 0.808,
-      "exp_close": 5766.24,
-      "target_price": 5802.18,
-      "stop_price": 5637.82,
-      "p_up": 0.669,
-      "quant_score": 0.6711,
-      "news_score": 0.4,
-      "combined": 0.5627,
-      "catalyst": "macro",
-      "news_summary": "Moderate market rally expected, no specific impact on INDIGO.",
+      "ref_close": 1921.9,
+      "exp_ret_pct": 0.519,
+      "exp_close": 1931.87,
+      "target_price": 1942.31,
+      "stop_price": 1901.49,
+      "p_up": 0.647,
+      "quant_score": 0.4143,
+      "news_score": 0.6,
+      "combined": 0.4886,
+      "catalyst": "order win",
+      "news_summary": "Adani Ports shares rise due to strong November cargo volumes",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.874,
+      "atr_pct": 2.124,
       "headlines": [
         {
-          "title": "Wipro shares in focus on bagging BP finance operations deal; about 3,000 BP employees to move to IT firm - Upstox",
-          "source": "Upstox",
-          "published": "2026-11-25T13:03:04+00:00"
+          "title": "Adani Ports shares: JP Morgan stays Overweight as November cargo rises 22% - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T09:16:08+00:00"
         },
         {
-          "title": "7 factors driving D-Street rally: Sensex, Nifty close with 2% gains, Rupee at 8-mth high - The Financial Express",
-          "source": "The Financial Express",
-          "published": "2026-11-25T11:48:25+00:00"
+          "title": "Adani Ports shares up 29% YTD; what brokerage says after November operational performance - Business Today",
+          "source": "Business Today",
+          "published": "2026-12-03T07:24:29+00:00"
         },
         {
-          "title": "Sensex surges 1,502 pts, Nifty reclaims 25,800; HUL jumps 6%, investors gain Rs 3 lakh cr - NewsDrum",
-          "source": "NewsDrum",
-          "published": "2026-11-25T11:26:31+00:00"
+          "title": "Adani Group stocks today, December 3: Adani Power falls 1.62%, Ambuja Cements slips 1.44%; Adani Ports gains - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T04:42:49+00:00"
         },
         {
-          "title": "Mid-market update: Indian equities defend opening gains; NIFTY50 trades above 25,700, SENSEX jumps 1700 pts - Upstox",
-          "source": "Upstox",
-          "published": "2026-11-25T07:54:52+00:00"
+          "title": "Top stocks to watch on brokerages today: Adani Ports, Adani Enterprises, CG Power and more - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T02:38:06+00:00"
         },
         {
-          "title": "SENSEX rallies over 1,300 pts, NIFTY50 above 25,650: Jupiter Wagons, L&T, Brigade Enterprises among buzzing stocks - Upstox",
-          "source": "Upstox",
-          "published": "2026-11-25T07:39:47+00:00"
+          "title": "Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia - Business Standard",
+          "source": "Business Standard",
+          "published": "2026-12-03T02:23:04+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 4,
-      "symbol": "BAJFINANCE",
-      "name": "Bajaj Finance",
+      "symbol": "CIPLA",
+      "name": "Cipla",
       "exchange": "NSE",
-      "ref_close": 1131.35,
-      "exp_ret_pct": 0.79,
-      "exp_close": 1140.29,
-      "target_price": 1149.5,
-      "stop_price": 1113.2,
-      "p_up": 0.648,
-      "quant_score": 0.6871,
-      "news_score": 0.2,
-      "combined": 0.4922,
-      "catalyst": "other",
-      "news_summary": "Mixed global economic data and unrelated corporate events do not impact Bajaj Finance directly.",
+      "ref_close": 1464.0,
+      "exp_ret_pct": 0.461,
+      "exp_close": 1470.74,
+      "target_price": 1479.03,
+      "stop_price": 1448.97,
+      "p_up": 0.635,
+      "quant_score": 0.4811,
+      "news_score": 0.4,
+      "combined": 0.4487,
+      "catalyst": "management",
+      "news_summary": "Mixed headlines with some positive management-related updates.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 3.209,
+      "atr_pct": 2.053,
       "headlines": [
         {
-          "title": "India's net FDI turns negative in September, records $4.9 billion outflow - Business Standard",
-          "source": "Business Standard",
-          "published": "2026-11-25T15:49:26+00:00"
+          "title": "CDMO to Semaglutide: What\u2019s driving recovery for Biocon, Cipla & 3 pharma stocks? - The Financial Express",
+          "source": "The Financial Express",
+          "published": "2026-12-03T10:58:15+00:00"
         },
         {
-          "title": "NRI deposit inflows jump to $125.6 billion in April-September period - Business Standard",
-          "source": "Business Standard",
-          "published": "2026-11-25T15:40:52+00:00"
+          "title": "Smallcap, midcaps may outperform; SBI, ICICI Bank, M&M, Cipla, Sterlite among Nirmal Bang's top picks - Business Today",
+          "source": "Business Today",
+          "published": "2026-12-03T08:50:51+00:00"
         },
         {
-          "title": "Outward remittances under LRS rise 6.1% to $15.7 billion in H1FY27 - Business Standard",
-          "source": "Business Standard",
-          "published": "2026-11-25T15:31:07+00:00"
+          "title": "Cohance rises 9% and Piramal Pharma 4% as Jefferies names five pharma turnaround bets - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-03T05:32:53+00:00"
         },
         {
-          "title": "Nifty recovers Monday's losses, moves within reach of record high - Livemint",
-          "source": "Livemint",
-          "published": "2026-11-25T15:18:49+00:00"
+          "title": "Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap? - The Financial Express",
+          "source": "The Financial Express",
+          "published": "2026-12-02T23:45:00+00:00"
         },
         {
-          "title": "Wipro secures $500 million contract from energy major BP - Livemint",
-          "source": "Livemint",
-          "published": "2026-11-25T14:59:34+00:00"
+          "title": "New bets?Jefferies spots 5 pharma stockswithstrong turnaround potential - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-02T12:06:08+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 5,
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank",
       "exchange": "NSE",
-      "ref_close": 509.0,
-      "exp_ret_pct": 0.558,
-      "exp_close": 511.84,
-      "target_price": 514.92,
-      "stop_price": 503.08,
-      "p_up": 0.644,
-      "quant_score": 0.667,
+      "ref_close": 1643.0,
+      "exp_ret_pct": 0.519,
+      "exp_close": 1651.52,
+      "target_price": 1662.84,
+      "stop_price": 1623.16,
+      "p_up": 0.629,
+      "quant_score": 0.5828,
       "news_score": 0.2,
-      "combined": 0.4802,
-      "catalyst": "management",
-      "news_summary": "Kotak Mahindra Bank gains slightly amid management-related positive news.",
+      "combined": 0.4297,
+      "catalyst": "regulatory",
+      "news_summary": "Mixed headlines, few specific to ICICI Bank; RBI MPC meeting expected to impact banking sector.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.325,
+      "atr_pct": 2.415,
       "headlines": [
         {
-          "title": "Nippon India Small Cap Fund Bets \u20b9571 Crore on ITC, Adds Bank of Baroda: Check Full Portfolio Changes - Trade Brains",
-          "source": "Trade Brains",
-          "published": "2026-11-25T14:00:37+00:00"
+          "title": "Top Traded by Value Today 03-Dec-2026: Shakti Pumps Rallies - Multibagg AI",
+          "source": "Multibagg AI",
+          "published": "2026-12-03T11:03:01+00:00"
         },
         {
-          "title": "BSE, Eternal, Titan, SBI among 18 Nifty 50 stocks that rallied 10\u201343% in 2026; what's driving gains? - Livemint",
-          "source": "Livemint",
-          "published": "2026-11-25T12:28:30+00:00"
+          "title": "Rs 1,650 Puts Draw 4,564 Contracts on ICICI Bank Ltd. as Stock Holds Above Key Moving Averages - MarketsMojo",
+          "source": "MarketsMojo",
+          "published": "2026-12-03T10:56:51+00:00"
         },
         {
-          "title": "HDFC Bank, ICICI Bank, Axis Bank shares surge; banking index zooms 18% in a month: What should investors do? - IndiaIPO",
-          "source": "IndiaIPO",
-          "published": "2026-11-25T11:08:07+00:00"
+          "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Australia",
+          "source": "Yahoo Finance Australia",
+          "published": "2026-12-03T09:58:14+00:00"
         },
         {
-          "title": "BT Closing Bell: Sensex, Nifty reverse previous session losses; here's what cheered investors - Business Today",
+          "title": "ICICI Foundation commits Rs 500 crore to IISc cancer care, research facilities - The Financial Express",
+          "source": "The Financial Express",
+          "published": "2026-12-03T09:39:43+00:00"
+        },
+        {
+          "title": "DCB, South Indian, KVB, CUB, PNB, Central Bank shares tumble ahead of RBI policy - Business Today",
           "source": "Business Today",
-          "published": "2026-11-25T10:50:28+00:00"
-        },
-        {
-          "title": "Kotak Mahindra Bank advances Wednesday, underperforms competitors - MarketWatch",
-          "source": "MarketWatch",
-          "published": "2026-11-25T10:30:00+00:00"
+          "published": "2026-12-03T09:35:56+00:00"
         }
       ],
       "low_conviction": false
@@ -271,9 +271,9 @@
       "act_ret_pct": -1.768,
       "error_pp": -2.578,
       "alpha_pct": -2.021,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.7
     },
     {
@@ -284,9 +284,9 @@
       "act_ret_pct": 1.172,
       "error_pp": 0.604,
       "alpha_pct": 0.919,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.692
     },
     {
@@ -297,9 +297,9 @@
       "act_ret_pct": -1.661,
       "error_pp": -2.469,
       "alpha_pct": -1.914,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.669
     },
     {
@@ -310,9 +310,9 @@
       "act_ret_pct": -2.961,
       "error_pp": -3.751,
       "alpha_pct": -3.214,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.648
     },
     {
@@ -323,9 +323,9 @@
       "act_ret_pct": 0.187,
       "error_pp": -0.371,
       "alpha_pct": -0.066,
-      "dir_hit": 1,
-      "target_hit": 0,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 0.0,
+      "stop_hit": 0.0,
       "p_up": 0.644
     },
     {
@@ -336,9 +336,9 @@
       "act_ret_pct": 0.486,
       "error_pp": -0.178,
       "alpha_pct": -1.367,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.648
     },
     {
@@ -349,9 +349,9 @@
       "act_ret_pct": 1.223,
       "error_pp": 0.682,
       "alpha_pct": -0.629,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.64
     },
     {
@@ -362,9 +362,9 @@
       "act_ret_pct": 3.567,
       "error_pp": 2.9,
       "alpha_pct": 1.714,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.637
     },
     {
@@ -375,9 +375,9 @@
       "act_ret_pct": 3.437,
       "error_pp": 2.887,
       "alpha_pct": 1.585,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.636
     },
     {
@@ -388,11 +388,11 @@
       "act_ret_pct": -0.717,
       "error_pp": -1.179,
       "alpha_pct": -2.569,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.627
     }
   ],
-  "asof_date": "2026-11-25"
+  "asof_date": "2026-12-03"
 }
