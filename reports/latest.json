@@ -1,238 +1,238 @@
 {
-  "generated_at": "2026-12-17T01:55:15.972407+05:30",
-  "target_date": "2026-12-04",
+  "generated_at": "2026-12-17T23:12:51.128024+05:30",
+  "target_date": "2026-12-18",
   "picks": [
     {
       "rank": 1,
-      "symbol": "BAJFINANCE",
-      "name": "Bajaj Finance",
+      "symbol": "LT",
+      "name": "Larsen and Toubro",
       "exchange": "NSE",
-      "ref_close": 1091.1,
-      "exp_ret_pct": 0.732,
-      "exp_close": 1099.08,
-      "target_price": 1104.94,
-      "stop_price": 1077.26,
-      "p_up": 0.673,
-      "quant_score": 0.5618,
+      "ref_close": 4290.0,
+      "exp_ret_pct": 0.418,
+      "exp_close": 4307.95,
+      "target_price": 4323.47,
+      "stop_price": 4256.53,
+      "p_up": 0.661,
+      "quant_score": 0.4937,
       "news_score": 0.6,
-      "combined": 0.5771,
+      "combined": 0.5362,
       "catalyst": "order win",
-      "news_summary": "Bajaj Finance secures additional funding through bond allotments, likely stabilizing stock price.",
+      "news_summary": "Positive news on Larsen and Toubro's finance segment expected to boost stock price.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.536,
+      "atr_pct": 1.561,
       "headlines": [
         {
-          "title": "Bajaj Finance allots \u20b91,156 crore in secured debentures - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T07:55:54+00:00"
+          "title": "Buy Larsen and toubro Finance; target of Rs 370: ICICI Securities - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-17T07:26:29+00:00"
         },
         {
-          "title": "Bajaj Finance NCD Allotment Rs 1,156 Crore December 2026 - Kalkine India",
-          "source": "Kalkine India",
-          "published": "2026-12-03T07:43:00+00:00"
+          "title": "A M Naik, The Man Who Made L&T A Household Name, Dies Aged 84 - NDTV Profit",
+          "source": "NDTV Profit",
+          "published": "2026-12-16T14:13:08+00:00"
         },
         {
-          "title": "India new issue-Bajaj Finance accepts bids for 10-year bonds, bankers say - marketscreener.com",
-          "source": "marketscreener.com",
-          "published": "2026-12-03T07:04:19+00:00"
+          "title": "Larsen & Toubro Share Price Rise Streak, Valuation Check - Univest",
+          "source": "Univest",
+          "published": "2026-12-16T05:55:00+00:00"
         },
         {
-          "title": "Bajaj Finance (NSE:BAJFINANCE) Gets Final Approvals for Euro MTN Programme - Kalkine India",
-          "source": "Kalkine India",
-          "published": "2026-12-03T06:32:00+00:00"
+          "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-16T02:43:11+00:00"
         },
         {
-          "title": "Stocks to watch on Thursday, December 3: Jio Platforms, BSE, Eternal, NTPC, Bajaj Finance, BPCL and more - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T03:47:45+00:00"
+          "title": "Larsen & Toubro Limited (LT.NS) stock price, news, quote and history - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "published": "2026-12-15T20:48:28+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 2,
-      "symbol": "TRENT",
-      "name": "Trent",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
       "exchange": "NSE",
-      "ref_close": 3445.0,
-      "exp_ret_pct": 0.643,
-      "exp_close": 3467.16,
-      "target_price": 3488.19,
-      "stop_price": 3401.81,
-      "p_up": 0.654,
-      "quant_score": 0.5886,
+      "ref_close": 2075.0,
+      "exp_ret_pct": 0.577,
+      "exp_close": 2086.98,
+      "target_price": 2098.26,
+      "stop_price": 2051.74,
+      "p_up": 0.655,
+      "quant_score": 0.5919,
       "news_score": 0.4,
-      "combined": 0.5132,
-      "catalyst": "market_guide",
-      "news_summary": "Trent expected to see moderate gains due to positive market sentiment and upcoming analyst meeting.",
+      "combined": 0.5151,
+      "catalyst": "order win",
+      "news_summary": "Mixed headlines; one positive deal completion, others neutral or mixed.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.507,
+      "atr_pct": 2.242,
       "headlines": [
         {
-          "title": "Trent Ltd schedules analyst meet with Bajaj Mutual Fund on Dec 10 - scanx.trade",
-          "source": "scanx.trade",
-          "published": "2026-12-03T12:29:51+00:00"
+          "title": "Sun Pharma completes $11.75B deal for Organon - ROI-NJ",
+          "source": "ROI-NJ",
+          "published": "2026-12-17T15:54:48+00:00"
         },
         {
-          "title": "Sensex Today Trades Flat | Nifty Below 25,650 | Trent & Tech Mahindra Top Losers - Equitymaster",
-          "source": "Equitymaster",
-          "published": "2026-12-03T04:43:51+00:00"
+          "title": "Stocks Radar: Sun Pharma, Tata Motors, SBI, M&M And More - NDTV Profit",
+          "source": "NDTV Profit",
+          "published": "2026-12-17T14:04:47+00:00"
         },
         {
-          "title": "Severn Trent stock reports 12,982 shares issued under Sharesave - AD HOC NEWS",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-02T23:54:59+00:00"
+          "title": "Sun Pharma Advanced Research Company Ltd Forms Death Cross, Signalling Bearish Trend - MarketsMojo",
+          "source": "MarketsMojo",
+          "published": "2026-12-17T12:30:52+00:00"
         },
         {
-          "title": "Trent Share Price - Upstox",
-          "source": "Upstox",
-          "published": "2026-12-02T19:56:57+00:00"
-        },
-        {
-          "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns - The Economic Times",
+          "title": "Sun Pharma - NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month - The Economic Times",
           "source": "The Economic Times",
-          "published": "2026-12-02T15:48:24+00:00"
+          "published": "2026-12-17T12:00:06+00:00"
+        },
+        {
+          "title": "Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "source": "Yahoo! Finance Canada",
+          "published": "2026-12-17T10:34:24+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 3,
-      "symbol": "ADANIPORTS",
-      "name": "Adani Ports",
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank",
       "exchange": "NSE",
-      "ref_close": 1921.9,
-      "exp_ret_pct": 0.519,
-      "exp_close": 1931.87,
-      "target_price": 1942.31,
-      "stop_price": 1901.49,
-      "p_up": 0.647,
-      "quant_score": 0.4143,
-      "news_score": 0.6,
-      "combined": 0.4886,
-      "catalyst": "order win",
-      "news_summary": "Adani Ports shares rise due to strong November cargo volumes",
+      "ref_close": 877.5,
+      "exp_ret_pct": 0.437,
+      "exp_close": 881.33,
+      "target_price": 885.61,
+      "stop_price": 869.39,
+      "p_up": 0.642,
+      "quant_score": 0.5213,
+      "news_score": 0.4,
+      "combined": 0.4728,
+      "catalyst": "management",
+      "news_summary": "Mixed headlines with some positive analyst ratings and industry insights.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.124,
+      "atr_pct": 1.848,
       "headlines": [
         {
-          "title": "Adani Ports shares: JP Morgan stays Overweight as November cargo rises 22% - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T09:16:08+00:00"
+          "title": "Go Fashion Cash Flow, Financial Statements - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-17T14:36:23+00:00"
         },
         {
-          "title": "Adani Ports shares up 29% YTD; what brokerage says after November operational performance - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-03T07:24:29+00:00"
+          "title": "HDFC Bank stock: Bernstein raises target to INR 1,250 - AD HOC NEWS",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-17T14:17:12+00:00"
         },
         {
-          "title": "Adani Group stocks today, December 3: Adani Power falls 1.62%, Ambuja Cements slips 1.44%; Adani Ports gains - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T04:42:49+00:00"
+          "title": "HDFC Bank Limited Reports ESG Rating Assignment - Nasdaq",
+          "source": "Nasdaq",
+          "published": "2026-12-17T13:08:00+00:00"
         },
         {
-          "title": "Top stocks to watch on brokerages today: Adani Ports, Adani Enterprises, CG Power and more - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T02:38:06+00:00"
+          "title": "Mas Fin Services Yearly results, Financial Summary - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-17T12:14:56+00:00"
         },
         {
-          "title": "Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia - Business Standard",
-          "source": "Business Standard",
-          "published": "2026-12-03T02:23:04+00:00"
+          "title": "HDB: NSE Sustainability assigns HDFC Bank ESG rating of 73 - Quantisnow",
+          "source": "Quantisnow",
+          "published": "2026-12-17T11:54:16+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 4,
-      "symbol": "CIPLA",
-      "name": "Cipla",
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors",
       "exchange": "NSE",
-      "ref_close": 1464.0,
-      "exp_ret_pct": 0.461,
-      "exp_close": 1470.74,
-      "target_price": 1479.03,
-      "stop_price": 1448.97,
-      "p_up": 0.635,
-      "quant_score": 0.4811,
+      "ref_close": 8356.0,
+      "exp_ret_pct": 0.484,
+      "exp_close": 8396.44,
+      "target_price": 8442.16,
+      "stop_price": 8269.84,
+      "p_up": 0.641,
+      "quant_score": 0.5155,
       "news_score": 0.4,
-      "combined": 0.4487,
-      "catalyst": "management",
-      "news_summary": "Mixed headlines with some positive management-related updates.",
+      "combined": 0.4693,
+      "catalyst": "earnings",
+      "news_summary": "Mixed headlines, mostly unrelated to Eicher Motors; slight positive tone due to earnings announcement.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.053,
+      "atr_pct": 2.062,
       "headlines": [
         {
-          "title": "CDMO to Semaglutide: What\u2019s driving recovery for Biocon, Cipla & 3 pharma stocks? - The Financial Express",
-          "source": "The Financial Express",
-          "published": "2026-12-03T10:58:15+00:00"
-        },
-        {
-          "title": "Smallcap, midcaps may outperform; SBI, ICICI Bank, M&M, Cipla, Sterlite among Nirmal Bang's top picks - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-03T08:50:51+00:00"
-        },
-        {
-          "title": "Cohance rises 9% and Piramal Pharma 4% as Jefferies names five pharma turnaround bets - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-03T05:32:53+00:00"
-        },
-        {
-          "title": "Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap? - The Financial Express",
-          "source": "The Financial Express",
-          "published": "2026-12-02T23:45:00+00:00"
-        },
-        {
-          "title": "New bets?Jefferies spots 5 pharma stockswithstrong turnaround potential - The Economic Times",
+          "title": "Half Yearly Results, Half yearly Earnings for IC Electricals Co. - The Economic Times",
           "source": "The Economic Times",
-          "published": "2026-12-02T12:06:08+00:00"
+          "published": "2026-12-17T14:30:36+00:00"
+        },
+        {
+          "title": "Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-17T10:09:20+00:00"
+        },
+        {
+          "title": "8 stocks Nirmal Bang is positive on ahead of UP elections; says BJP may retain power - Business Today",
+          "source": "Business Today",
+          "published": "2026-12-17T03:18:16+00:00"
+        },
+        {
+          "title": "Sanginita Chemicals Cash Flow, Financial Statements - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-16T22:50:21+00:00"
+        },
+        {
+          "title": "Black Opal Consult Cash Flow, Financial Statements - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-16T22:26:26+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 5,
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank",
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals",
       "exchange": "NSE",
-      "ref_close": 1643.0,
-      "exp_ret_pct": 0.519,
-      "exp_close": 1651.52,
-      "target_price": 1662.84,
-      "stop_price": 1623.16,
-      "p_up": 0.629,
-      "quant_score": 0.5828,
+      "ref_close": 9575.5,
+      "exp_ret_pct": 0.38,
+      "exp_close": 9611.9,
+      "target_price": 9659.05,
+      "stop_price": 9491.95,
+      "p_up": 0.631,
+      "quant_score": 0.5927,
       "news_score": 0.2,
-      "combined": 0.4297,
-      "catalyst": "regulatory",
-      "news_summary": "Mixed headlines, few specific to ICICI Bank; RBI MPC meeting expected to impact banking sector.",
+      "combined": 0.4356,
+      "catalyst": "other",
+      "news_summary": "Mixed global economic news and no specific company-related events affecting Apollo Hospitals.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.415,
+      "atr_pct": 1.745,
       "headlines": [
         {
-          "title": "Top Traded by Value Today 03-Dec-2026: Shakti Pumps Rallies - Multibagg AI",
-          "source": "Multibagg AI",
-          "published": "2026-12-03T11:03:01+00:00"
-        },
-        {
-          "title": "Rs 1,650 Puts Draw 4,564 Contracts on ICICI Bank Ltd. as Stock Holds Above Key Moving Averages - MarketsMojo",
-          "source": "MarketsMojo",
-          "published": "2026-12-03T10:56:51+00:00"
-        },
-        {
-          "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Australia",
-          "source": "Yahoo Finance Australia",
-          "published": "2026-12-03T09:58:14+00:00"
-        },
-        {
-          "title": "ICICI Foundation commits Rs 500 crore to IISc cancer care, research facilities - The Financial Express",
-          "source": "The Financial Express",
-          "published": "2026-12-03T09:39:43+00:00"
-        },
-        {
-          "title": "DCB, South Indian, KVB, CUB, PNB, Central Bank shares tumble ahead of RBI policy - Business Today",
+          "title": "ABH Healthcare Ltd Share Price Today,, ABH Share Price NSE, BSE - Business Today",
           "source": "Business Today",
-          "published": "2026-12-03T09:35:56+00:00"
+          "published": "2026-12-17T16:00:01+00:00"
+        },
+        {
+          "title": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-17T11:35:46+00:00"
+        },
+        {
+          "title": "Credent Connect N Care Ltd (CREDENT) Share Price - Business Today",
+          "source": "Business Today",
+          "published": "2026-12-17T04:33:51+00:00"
+        },
+        {
+          "title": "What is the biggest stock market risk for 2027? Deutsche Bank survey discloses - CNBC TV18",
+          "source": "CNBC TV18",
+          "published": "2026-12-16T23:56:29+00:00"
+        },
+        {
+          "title": "Apollo Micro Systems board to consider preferential allotment on Jul 6 - scanx.trade",
+          "source": "scanx.trade",
+          "published": "2026-12-16T19:50:27+00:00"
         }
       ],
       "low_conviction": false
@@ -271,9 +271,9 @@
       "act_ret_pct": -2.805,
       "error_pp": -3.537,
       "alpha_pct": -3.001,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.673
     },
     {
@@ -284,9 +284,9 @@
       "act_ret_pct": -2.633,
       "error_pp": -3.276,
       "alpha_pct": -2.829,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.654
     },
     {
@@ -297,9 +297,9 @@
       "act_ret_pct": -0.255,
       "error_pp": -0.774,
       "alpha_pct": -0.451,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 0,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 0.0,
       "p_up": 0.647
     },
     {
@@ -310,9 +310,9 @@
       "act_ret_pct": 0.41,
       "error_pp": -0.051,
       "alpha_pct": 0.213,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 1,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 1.0,
       "p_up": 0.635
     },
     {
@@ -323,9 +323,9 @@
       "act_ret_pct": 1.217,
       "error_pp": 0.698,
       "alpha_pct": 1.021,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.629
     },
     {
@@ -336,9 +336,9 @@
       "act_ret_pct": -1.768,
       "error_pp": -2.578,
       "alpha_pct": -2.021,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.7
     },
     {
@@ -349,9 +349,9 @@
       "act_ret_pct": 1.172,
       "error_pp": 0.604,
       "alpha_pct": 0.919,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.692
     },
     {
@@ -362,9 +362,9 @@
       "act_ret_pct": -1.661,
       "error_pp": -2.469,
       "alpha_pct": -1.914,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.669
     },
     {
@@ -375,9 +375,9 @@
       "act_ret_pct": -2.961,
       "error_pp": -3.751,
       "alpha_pct": -3.214,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.648
     },
     {
@@ -388,9 +388,9 @@
       "act_ret_pct": 0.187,
       "error_pp": -0.371,
       "alpha_pct": -0.066,
-      "dir_hit": 1,
-      "target_hit": 0,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 0.0,
+      "stop_hit": 0.0,
       "p_up": 0.644
     },
     {
@@ -401,9 +401,9 @@
       "act_ret_pct": 0.486,
       "error_pp": -0.178,
       "alpha_pct": -1.367,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.648
     },
     {
@@ -414,9 +414,9 @@
       "act_ret_pct": 1.223,
       "error_pp": 0.682,
       "alpha_pct": -0.629,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.64
     },
     {
@@ -427,9 +427,9 @@
       "act_ret_pct": 3.567,
       "error_pp": 2.9,
       "alpha_pct": 1.714,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.637
     },
     {
@@ -440,9 +440,9 @@
       "act_ret_pct": 3.437,
       "error_pp": 2.887,
       "alpha_pct": 1.585,
-      "dir_hit": 1,
-      "target_hit": 1,
-      "stop_hit": 0,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
       "p_up": 0.636
     },
     {
@@ -453,11 +453,11 @@
       "act_ret_pct": -0.717,
       "error_pp": -1.179,
       "alpha_pct": -2.569,
-      "dir_hit": 0,
-      "target_hit": 0,
-      "stop_hit": 1,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
       "p_up": 0.627
     }
   ],
-  "asof_date": "2026-12-03"
+  "asof_date": "2026-12-17"
 }

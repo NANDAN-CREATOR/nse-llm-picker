@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 706" width="900" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <rect width="900" height="706" rx="14" fill="#0f0f1e"/>
 <text x="28" y="40" font-size="22" fill="#f4f4f8" text-anchor="start" font-weight="bold">NSE LLM Picker</text>
-<text x="28" y="62" font-size="12.5" fill="#9a9ab5" text-anchor="start" font-weight="normal">Top 5 for session 2026-12-04  |  based on close of 2026-12-03  |  updated 2026-12-17 01:55 IST</text>
+<text x="28" y="62" font-size="12.5" fill="#9a9ab5" text-anchor="start" font-weight="normal">Top 5 for session 2026-12-18  |  based on close of 2026-12-17  |  updated 2026-12-17 23:12 IST</text>
 <text x="872" y="40" font-size="11" fill="#9a9ab5" text-anchor="end" font-weight="normal">experiment, not investment advice</text>
 <rect x="16" y="86" width="868" height="224" rx="10" fill="#181830"/>
 <text x="28" y="110" font-size="11.5" fill="#9a9ab5" text-anchor="start" font-weight="bold">#</text>
@@ -14,59 +14,59 @@
 <text x="625" y="110" font-size="11.5" fill="#9a9ab5" text-anchor="start" font-weight="bold">Combined</text>
 <line x1="28" x2="872" y1="120" y2="120" stroke="#2a2a48"/>
 <text x="28" y="145" font-size="14" fill="#7c6cf0" text-anchor="start" font-weight="bold">1</text>
-<text x="60" y="145" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">BAJFINANCE</text>
-<text x="250" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,091.10</text>
-<text x="335" y="145" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.73%</text>
-<text x="425" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,104.94</text>
-<text x="515" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,077.26</text>
-<text x="580" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">67%</text>
+<text x="60" y="145" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">LT</text>
+<text x="250" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">4,290.00</text>
+<text x="335" y="145" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.42%</text>
+<text x="425" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">4,323.47</text>
+<text x="515" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">4,256.53</text>
+<text x="580" y="145" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">66%</text>
 <rect x="625" y="134" width="170" height="10" rx="5" fill="#2a2a48"/>
-<rect x="625" y="134" width="98" height="10" rx="5" fill="#2ecc8f"/>
-<text x="806" y="143" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.58</text>
+<rect x="625" y="134" width="91" height="10" rx="5" fill="#2ecc8f"/>
+<text x="806" y="143" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.54</text>
 <line x1="28" x2="872" y1="158" y2="158" stroke="#2a2a48"/>
 <text x="28" y="183" font-size="14" fill="#7c6cf0" text-anchor="start" font-weight="bold">2</text>
-<text x="60" y="183" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">TRENT</text>
-<text x="250" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">3,445.00</text>
-<text x="335" y="183" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.64%</text>
-<text x="425" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">3,488.19</text>
-<text x="515" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">3,401.81</text>
-<text x="580" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">65%</text>
+<text x="60" y="183" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">SUNPHARMA</text>
+<text x="250" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">2,075.00</text>
+<text x="335" y="183" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.58%</text>
+<text x="425" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">2,098.26</text>
+<text x="515" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">2,051.74</text>
+<text x="580" y="183" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">66%</text>
 <rect x="625" y="172" width="170" height="10" rx="5" fill="#2a2a48"/>
-<rect x="625" y="172" width="87" height="10" rx="5" fill="#2ecc8f"/>
-<text x="806" y="181" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.51</text>
+<rect x="625" y="172" width="88" height="10" rx="5" fill="#2ecc8f"/>
+<text x="806" y="181" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.52</text>
 <line x1="28" x2="872" y1="196" y2="196" stroke="#2a2a48"/>
 <text x="28" y="221" font-size="14" fill="#7c6cf0" text-anchor="start" font-weight="bold">3</text>
-<text x="60" y="221" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">ADANIPORTS</text>
-<text x="250" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,921.90</text>
-<text x="335" y="221" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.52%</text>
-<text x="425" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,942.31</text>
-<text x="515" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,901.49</text>
-<text x="580" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">65%</text>
+<text x="60" y="221" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">HDFCBANK</text>
+<text x="250" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">877.50</text>
+<text x="335" y="221" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.44%</text>
+<text x="425" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">885.61</text>
+<text x="515" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">869.39</text>
+<text x="580" y="221" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">64%</text>
 <rect x="625" y="210" width="170" height="10" rx="5" fill="#2a2a48"/>
-<rect x="625" y="210" width="83" height="10" rx="5" fill="#2ecc8f"/>
-<text x="806" y="219" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.49</text>
+<rect x="625" y="210" width="80" height="10" rx="5" fill="#2ecc8f"/>
+<text x="806" y="219" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.47</text>
 <line x1="28" x2="872" y1="234" y2="234" stroke="#2a2a48"/>
 <text x="28" y="259" font-size="14" fill="#7c6cf0" text-anchor="start" font-weight="bold">4</text>
-<text x="60" y="259" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">CIPLA</text>
-<text x="250" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,464.00</text>
-<text x="335" y="259" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.46%</text>
-<text x="425" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,479.03</text>
-<text x="515" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,448.97</text>
+<text x="60" y="259" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">EICHERMOT</text>
+<text x="250" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">8,356.00</text>
+<text x="335" y="259" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.48%</text>
+<text x="425" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">8,442.16</text>
+<text x="515" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">8,269.84</text>
 <text x="580" y="259" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">64%</text>
 <rect x="625" y="248" width="170" height="10" rx="5" fill="#2a2a48"/>
-<rect x="625" y="248" width="76" height="10" rx="5" fill="#2ecc8f"/>
-<text x="806" y="257" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.45</text>
+<rect x="625" y="248" width="80" height="10" rx="5" fill="#2ecc8f"/>
+<text x="806" y="257" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.47</text>
 <line x1="28" x2="872" y1="272" y2="272" stroke="#2a2a48"/>
 <text x="28" y="297" font-size="14" fill="#7c6cf0" text-anchor="start" font-weight="bold">5</text>
-<text x="60" y="297" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">ICICIBANK</text>
-<text x="250" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,643.00</text>
-<text x="335" y="297" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.52%</text>
-<text x="425" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,662.84</text>
-<text x="515" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">1,623.16</text>
+<text x="60" y="297" font-size="14" fill="#f4f4f8" text-anchor="start" font-weight="bold">APOLLOHOSP</text>
+<text x="250" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">9,575.50</text>
+<text x="335" y="297" font-size="13" fill="#2ecc8f" text-anchor="end" font-weight="bold">+0.38%</text>
+<text x="425" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">9,659.05</text>
+<text x="515" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">9,491.95</text>
 <text x="580" y="297" font-size="13" fill="#f4f4f8" text-anchor="end" font-weight="normal">63%</text>
 <rect x="625" y="286" width="170" height="10" rx="5" fill="#2a2a48"/>
-<rect x="625" y="286" width="73" height="10" rx="5" fill="#2ecc8f"/>
-<text x="806" y="295" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.43</text>
+<rect x="625" y="286" width="74" height="10" rx="5" fill="#2ecc8f"/>
+<text x="806" y="295" font-size="12.5" fill="#f4f4f8" text-anchor="start" font-weight="normal">+0.44</text>
 <text x="28" y="338" font-size="17" fill="#f4f4f8" text-anchor="start" font-weight="bold">Expectation vs reality</text>
 <rect x="16" y="352" width="166" height="62" rx="10" fill="#181830"/>
 <text x="30.0" y="374" font-size="11.5" fill="#9a9ab5" text-anchor="start" font-weight="normal">Session scored</text>
