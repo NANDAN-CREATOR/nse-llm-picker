@@ -1,238 +1,238 @@
 {
-  "generated_at": "2026-12-17T23:12:51.128024+05:30",
-  "target_date": "2026-12-18",
+  "generated_at": "2026-12-18T22:28:22.653893+05:30",
+  "target_date": "2026-12-21",
   "picks": [
     {
       "rank": 1,
-      "symbol": "LT",
-      "name": "Larsen and Toubro",
+      "symbol": "TECHM",
+      "name": "Tech Mahindra",
       "exchange": "NSE",
-      "ref_close": 4290.0,
-      "exp_ret_pct": 0.418,
-      "exp_close": 4307.95,
-      "target_price": 4323.47,
-      "stop_price": 4256.53,
-      "p_up": 0.661,
-      "quant_score": 0.4937,
+      "ref_close": 960.8,
+      "exp_ret_pct": 0.907,
+      "exp_close": 969.51,
+      "target_price": 975.57,
+      "stop_price": 946.03,
+      "p_up": 0.677,
+      "quant_score": 0.5833,
       "news_score": 0.6,
-      "combined": 0.5362,
-      "catalyst": "order win",
-      "news_summary": "Positive news on Larsen and Toubro's finance segment expected to boost stock price.",
+      "combined": 0.59,
+      "catalyst": "management",
+      "news_summary": "Tech Mahindra outperforms competitors, gaining market capitalization.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.561,
+      "atr_pct": 3.074,
       "headlines": [
         {
-          "title": "Buy Larsen and toubro Finance; target of Rs 370: ICICI Securities - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-17T07:26:29+00:00"
+          "title": "Tech Mahindra pips Wipro in mkt cap as Joshi\u2019s turnaround gains traction - The Times of India",
+          "source": "The Times of India",
+          "published": "2026-12-18T16:08:00+00:00"
         },
         {
-          "title": "A M Naik, The Man Who Made L&T A Household Name, Dies Aged 84 - NDTV Profit",
-          "source": "NDTV Profit",
-          "published": "2026-12-16T14:13:08+00:00"
+          "title": "Tech Mahindra overtakes Wipro in market capitalisation at \u20b91.88 trillion - Business Standard",
+          "source": "Business Standard",
+          "published": "2026-12-18T14:11:21+00:00"
         },
         {
-          "title": "Larsen & Toubro Share Price Rise Streak, Valuation Check - Univest",
-          "source": "Univest",
-          "published": "2026-12-16T05:55:00+00:00"
+          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
+          "source": "The Tribune",
+          "published": "2026-12-18T11:34:10+00:00"
         },
         {
-          "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-16T02:43:11+00:00"
+          "title": "Tech Mahindra climbs Friday, outperforms competitors - MarketWatch",
+          "source": "MarketWatch",
+          "published": "2026-12-18T10:33:00+00:00"
         },
         {
-          "title": "Larsen & Toubro Limited (LT.NS) stock price, news, quote and history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "published": "2026-12-15T20:48:28+00:00"
+          "title": "NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-18T10:10:05+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 2,
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharma",
+      "symbol": "LT",
+      "name": "Larsen and Toubro",
       "exchange": "NSE",
-      "ref_close": 2075.0,
-      "exp_ret_pct": 0.577,
-      "exp_close": 2086.98,
-      "target_price": 2098.26,
-      "stop_price": 2051.74,
-      "p_up": 0.655,
-      "quant_score": 0.5919,
-      "news_score": 0.4,
-      "combined": 0.5151,
-      "catalyst": "order win",
-      "news_summary": "Mixed headlines; one positive deal completion, others neutral or mixed.",
+      "ref_close": 4324.8,
+      "exp_ret_pct": 0.395,
+      "exp_close": 4341.9,
+      "target_price": 4357.61,
+      "stop_price": 4291.99,
+      "p_up": 0.656,
+      "quant_score": 0.4685,
+      "news_score": 0.6,
+      "combined": 0.5211,
+      "catalyst": "management",
+      "news_summary": "L&T shares rise after removing significant debt exposure, likely to support price in next session.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.242,
+      "atr_pct": 1.517,
       "headlines": [
         {
-          "title": "Sun Pharma completes $11.75B deal for Organon - ROI-NJ",
-          "source": "ROI-NJ",
-          "published": "2026-12-17T15:54:48+00:00"
+          "title": "Nvidia's Legal and Analyst Headwinds Mount as Shares Slip on Tradegate - AD HOC NEWS",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-18T12:13:12+00:00"
         },
         {
-          "title": "Stocks Radar: Sun Pharma, Tata Motors, SBI, M&M And More - NDTV Profit",
-          "source": "NDTV Profit",
-          "published": "2026-12-17T14:04:47+00:00"
+          "title": "Sensex rebalancing today - Check potential inflows and outflows for these stocks - CNBC TV18",
+          "source": "CNBC TV18",
+          "published": "2026-12-18T08:43:37+00:00"
         },
         {
-          "title": "Sun Pharma Advanced Research Company Ltd Forms Death Cross, Signalling Bearish Trend - MarketsMojo",
-          "source": "MarketsMojo",
-          "published": "2026-12-17T12:30:52+00:00"
+          "title": "L&T Shares Rise After Hyderabad Metro Exit Removes Rs. 135 bn Debt - Construction World",
+          "source": "Construction World",
+          "published": "2026-12-18T06:01:32+00:00"
         },
         {
-          "title": "Sun Pharma - NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-17T12:00:06+00:00"
+          "title": "Larsen & Toubro Limited (LT.NS) stock price, news, quote and history - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "published": "2026-12-17T10:12:40+00:00"
         },
         {
-          "title": "Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "source": "Yahoo! Finance Canada",
-          "published": "2026-12-17T10:34:24+00:00"
+          "title": "Buy Larsen and toubro Finance; target of Rs 370: ICICI Securities - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-17T07:26:29+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 3,
-      "symbol": "HDFCBANK",
-      "name": "HDFC Bank",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
       "exchange": "NSE",
-      "ref_close": 877.5,
-      "exp_ret_pct": 0.437,
-      "exp_close": 881.33,
-      "target_price": 885.61,
-      "stop_price": 869.39,
-      "p_up": 0.642,
-      "quant_score": 0.5213,
+      "ref_close": 2170.8,
+      "exp_ret_pct": 0.582,
+      "exp_close": 2183.44,
+      "target_price": 2195.09,
+      "stop_price": 2146.51,
+      "p_up": 0.656,
+      "quant_score": 0.6007,
       "news_score": 0.4,
-      "combined": 0.4728,
-      "catalyst": "management",
-      "news_summary": "Mixed headlines with some positive analyst ratings and industry insights.",
+      "combined": 0.5204,
+      "catalyst": "sector",
+      "news_summary": "Stocks in PSU banks and healthcare sectors perform well, positively impacting Sun Pharma.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.848,
+      "atr_pct": 2.238,
       "headlines": [
         {
-          "title": "Go Fashion Cash Flow, Financial Statements - The Economic Times",
+          "title": "Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "published": "2026-12-18T13:30:00+00:00"
+        },
+        {
+          "title": "Top gainers and losers, Dec 18: BSE shares rally 9%, Sun Pharma surges 5%, IndiGo falls 2%; check list - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-18T13:10:44+00:00"
+        },
+        {
+          "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month - The Economic Times",
           "source": "The Economic Times",
-          "published": "2026-12-17T14:36:23+00:00"
+          "published": "2026-12-18T12:28:27+00:00"
         },
         {
-          "title": "HDFC Bank stock: Bernstein raises target to INR 1,250 - AD HOC NEWS",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-17T14:17:12+00:00"
+          "title": "SUNPHARMA Share Price Today - Sun Pharmaceutical on NSE/BSE - scanx.trade",
+          "source": "scanx.trade",
+          "published": "2026-12-18T11:34:44+00:00"
         },
         {
-          "title": "HDFC Bank Limited Reports ESG Rating Assignment - Nasdaq",
-          "source": "Nasdaq",
-          "published": "2026-12-17T13:08:00+00:00"
-        },
-        {
-          "title": "Mas Fin Services Yearly results, Financial Summary - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-17T12:14:56+00:00"
-        },
-        {
-          "title": "HDB: NSE Sustainability assigns HDFC Bank ESG rating of 73 - Quantisnow",
-          "source": "Quantisnow",
-          "published": "2026-12-17T11:54:16+00:00"
+          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
+          "source": "The Tribune",
+          "published": "2026-12-18T11:34:10+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 4,
-      "symbol": "EICHERMOT",
-      "name": "Eicher Motors",
+      "symbol": "CIPLA",
+      "name": "Cipla",
       "exchange": "NSE",
-      "ref_close": 8356.0,
-      "exp_ret_pct": 0.484,
-      "exp_close": 8396.44,
-      "target_price": 8442.16,
-      "stop_price": 8269.84,
-      "p_up": 0.641,
-      "quant_score": 0.5155,
+      "ref_close": 1589.5,
+      "exp_ret_pct": 0.489,
+      "exp_close": 1597.28,
+      "target_price": 1606.58,
+      "stop_price": 1572.42,
+      "p_up": 0.637,
+      "quant_score": 0.4924,
       "news_score": 0.4,
-      "combined": 0.4693,
-      "catalyst": "earnings",
-      "news_summary": "Mixed headlines, mostly unrelated to Eicher Motors; slight positive tone due to earnings announcement.",
+      "combined": 0.4554,
+      "catalyst": "regulatory",
+      "news_summary": "Cipla shareholders approve new director appointment, no immediate impact expected.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.062,
+      "atr_pct": 2.149,
       "headlines": [
         {
-          "title": "Half Yearly Results, Half yearly Earnings for IC Electricals Co. - The Economic Times",
+          "title": "Cipla - Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month - The Economic Times",
           "source": "The Economic Times",
-          "published": "2026-12-17T14:30:36+00:00"
+          "published": "2026-12-18T12:49:08+00:00"
         },
         {
-          "title": "Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers - Dailyhunt",
-          "source": "Dailyhunt",
-          "published": "2026-12-17T10:09:20+00:00"
+          "title": "Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers - Upstox",
+          "source": "Upstox",
+          "published": "2026-12-18T10:20:04+00:00"
         },
         {
-          "title": "8 stocks Nirmal Bang is positive on ahead of UP elections; says BJP may retain power - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-17T03:18:16+00:00"
+          "title": "Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-18T09:04:03+00:00"
         },
         {
-          "title": "Sanginita Chemicals Cash Flow, Financial Statements - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-16T22:50:21+00:00"
+          "title": "Stocks Radar: Tata Consultancy Services, Cipla, Mahindra & Mahindra And More - NDTV Profit",
+          "source": "NDTV Profit",
+          "published": "2026-12-18T08:29:14+00:00"
         },
         {
-          "title": "Black Opal Consult Cash Flow, Financial Statements - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-16T22:26:26+00:00"
+          "title": "Cipla Ltd. Surges 3.35% to Day's High of Rs 1565 \u2014 Outperforms Sector by 1.39 Percentage Points - MarketsMojo",
+          "source": "MarketsMojo",
+          "published": "2026-12-18T07:18:27+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 5,
-      "symbol": "APOLLOHOSP",
-      "name": "Apollo Hospitals",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
       "exchange": "NSE",
-      "ref_close": 9575.5,
-      "exp_ret_pct": 0.38,
-      "exp_close": 9611.9,
-      "target_price": 9659.05,
-      "stop_price": 9491.95,
-      "p_up": 0.631,
-      "quant_score": 0.5927,
-      "news_score": 0.2,
-      "combined": 0.4356,
+      "ref_close": 2540.0,
+      "exp_ret_pct": 0.678,
+      "exp_close": 2557.21,
+      "target_price": 2578.2,
+      "stop_price": 2501.8,
+      "p_up": 0.635,
+      "quant_score": 0.4843,
+      "news_score": 0.4,
+      "combined": 0.4506,
       "catalyst": "other",
-      "news_summary": "Mixed global economic news and no specific company-related events affecting Apollo Hospitals.",
+      "news_summary": "Mixed headlines with no clear impact on TCS stock price.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.745,
+      "atr_pct": 3.008,
       "headlines": [
         {
-          "title": "ABH Healthcare Ltd Share Price Today,, ABH Share Price NSE, BSE - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-17T16:00:01+00:00"
+          "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest? - IndiaIPO",
+          "source": "IndiaIPO",
+          "published": "2026-12-18T14:34:31+00:00"
         },
         {
-          "title": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-17T11:35:46+00:00"
+          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
+          "source": "The Tribune",
+          "published": "2026-12-18T11:34:10+00:00"
         },
         {
-          "title": "Credent Connect N Care Ltd (CREDENT) Share Price - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-17T04:33:51+00:00"
+          "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "published": "2026-12-18T09:35:40+00:00"
         },
         {
-          "title": "What is the biggest stock market risk for 2027? Deutsche Bank survey discloses - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-12-16T23:56:29+00:00"
+          "title": "MHADA and TCS to shape Maharashtra\u2019s rental housing future with AI and digital technology | EquityBulls - Howl.Link",
+          "source": "Howl.Link",
+          "published": "2026-12-18T09:03:07+00:00"
         },
         {
-          "title": "Apollo Micro Systems board to consider preferential allotment on Jul 6 - scanx.trade",
-          "source": "scanx.trade",
-          "published": "2026-12-16T19:50:27+00:00"
+          "title": "India IT Services: Brokerages see FY28 recovery after Accenture results; TCS among 5 stocks in focus - The Financial Express",
+          "source": "The Financial Express",
+          "published": "2026-12-18T08:59:21+00:00"
         }
       ],
       "low_conviction": false
@@ -240,29 +240,94 @@
   ],
   "scorecard": {
     "pick": {
-      "n": 3.0,
-      "direction_hit_rate": 0.3333333333333333,
-      "avg_p_up_prior": 0.6736666666666666,
-      "avg_expected_pct": 0.7353333333333335,
-      "avg_actual_pct": -1.3623333333333332,
-      "mean_abs_error_pp": 2.0976666666666666,
-      "avg_alpha_pct": -2.1296666666666666,
-      "target_hit_rate": 0.3333333333333333,
-      "stop_hit_rate": 0.6666666666666666
+      "n": 4.0,
+      "direction_hit_rate": 0.5,
+      "avg_p_up_prior": 0.6705,
+      "avg_expected_pct": 0.6560000000000001,
+      "avg_actual_pct": -0.819,
+      "mean_abs_error_pp": 1.6714999999999998,
+      "avg_alpha_pct": -1.4609999999999999,
+      "target_hit_rate": 0.5,
+      "stop_hit_rate": 0.5
     },
     "shadow": {
-      "n": 12.0,
-      "direction_hit_rate": 0.5833333333333334,
-      "avg_p_up_prior": 0.6465,
-      "avg_expected_pct": 0.5905000000000001,
-      "avg_actual_pct": 0.24883333333333332,
-      "mean_abs_error_pp": 1.6368333333333334,
-      "avg_alpha_pct": -0.5183333333333333,
-      "target_hit_rate": 0.5,
-      "stop_hit_rate": 0.4166666666666667
+      "n": 16.0,
+      "direction_hit_rate": 0.625,
+      "avg_p_up_prior": 0.6454375,
+      "avg_expected_pct": 0.56025,
+      "avg_actual_pct": 0.5430625,
+      "mean_abs_error_pp": 1.5363125,
+      "avg_alpha_pct": -0.09881250000000003,
+      "target_hit_rate": 0.5625,
+      "stop_hit_rate": 0.375
     }
   },
   "history": [
+    {
+      "target_date": "2026-12-18",
+      "rank": 1,
+      "symbol": "LT",
+      "exp_ret_pct": 0.418,
+      "act_ret_pct": 0.811,
+      "error_pp": 0.393,
+      "alpha_pct": 0.545,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
+      "p_up": 0.661
+    },
+    {
+      "target_date": "2026-12-18",
+      "rank": 2,
+      "symbol": "SUNPHARMA",
+      "exp_ret_pct": 0.577,
+      "act_ret_pct": 4.617,
+      "error_pp": 4.04,
+      "alpha_pct": 4.351,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
+      "p_up": 0.655
+    },
+    {
+      "target_date": "2026-12-18",
+      "rank": 3,
+      "symbol": "HDFCBANK",
+      "exp_ret_pct": 0.437,
+      "act_ret_pct": -0.12,
+      "error_pp": -0.557,
+      "alpha_pct": -0.386,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.642
+    },
+    {
+      "target_date": "2026-12-18",
+      "rank": 4,
+      "symbol": "EICHERMOT",
+      "exp_ret_pct": 0.484,
+      "act_ret_pct": 0.658,
+      "error_pp": 0.174,
+      "alpha_pct": 0.392,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
+      "p_up": 0.641
+    },
+    {
+      "target_date": "2026-12-18",
+      "rank": 5,
+      "symbol": "APOLLOHOSP",
+      "exp_ret_pct": 0.38,
+      "act_ret_pct": 0.548,
+      "error_pp": 0.168,
+      "alpha_pct": 0.282,
+      "dir_hit": 1.0,
+      "target_hit": 1.0,
+      "stop_hit": 0.0,
+      "p_up": 0.631
+    },
     {
       "target_date": "2026-12-04",
       "rank": 1,
@@ -459,5 +524,5 @@
       "p_up": 0.627
     }
   ],
-  "asof_date": "2026-12-17"
+  "asof_date": "2026-12-18"
 }
