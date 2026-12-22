@@ -1,238 +1,238 @@
 {
-  "generated_at": "2026-12-22T01:55:13.506096+05:30",
-  "target_date": "2026-12-21",
+  "generated_at": "2026-12-22T23:58:16.136865+05:30",
+  "target_date": "2026-12-23",
   "picks": [
     {
       "rank": 1,
-      "symbol": "TECHM",
-      "name": "Tech Mahindra",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
       "exchange": "NSE",
-      "ref_close": 960.8,
-      "exp_ret_pct": 0.907,
-      "exp_close": 969.51,
-      "target_price": 975.57,
-      "stop_price": 946.03,
-      "p_up": 0.677,
-      "quant_score": 0.5833,
-      "news_score": 0.6,
-      "combined": 0.59,
+      "ref_close": 2150.0,
+      "exp_ret_pct": 0.589,
+      "exp_close": 2162.66,
+      "target_price": 2173.06,
+      "stop_price": 2126.94,
+      "p_up": 0.665,
+      "quant_score": 0.6484,
+      "news_score": 0.4,
+      "combined": 0.5491,
       "catalyst": "management",
-      "news_summary": "Tech Mahindra outperforms competitors, gaining market capitalization.",
+      "news_summary": "Mixed headlines, mostly unrelated to Sun Pharma; slight positive sentiment due to sector performance.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 3.074,
+      "atr_pct": 2.145,
       "headlines": [
         {
-          "title": "Tech Mahindra pips Wipro in mkt cap as Joshi\u2019s turnaround gains traction - The Times of India",
-          "source": "The Times of India",
-          "published": "2026-12-18T16:08:00+00:00"
+          "title": "Pharma sector shines as Nifty Pharma hits 52-week high with 34% annual gains - Rediff.com",
+          "source": "Rediff.com",
+          "published": "2026-12-22T10:46:37+00:00"
         },
         {
-          "title": "Tech Mahindra overtakes Wipro in market capitalisation at \u20b91.88 trillion - Business Standard",
-          "source": "Business Standard",
-          "published": "2026-12-18T14:11:21+00:00"
+          "title": "Zydus Lifesciences partners with Sun Pharma, shares up - BusinessLine",
+          "source": "BusinessLine",
+          "published": "2026-12-22T10:37:45+00:00"
         },
         {
-          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
-          "source": "The Tribune",
-          "published": "2026-12-18T11:34:10+00:00"
+          "title": "GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target - Livemint",
+          "source": "Livemint",
+          "published": "2026-12-22T10:33:00+00:00"
         },
         {
-          "title": "Tech Mahindra climbs Friday, outperforms competitors - MarketWatch",
-          "source": "MarketWatch",
-          "published": "2026-12-18T10:33:00+00:00"
+          "title": "Nifty Pharma surges 38% so far in 2026: What fuelled the rally? Will the momentum sustain in 2027? Experts share top pharma stocks to buy now - ET Now",
+          "source": "ET Now",
+          "published": "2026-12-22T09:24:55+00:00"
         },
         {
-          "title": "NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green - Dailyhunt",
-          "source": "Dailyhunt",
-          "published": "2026-12-18T10:10:05+00:00"
+          "title": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming - ET Now",
+          "source": "ET Now",
+          "published": "2026-12-22T09:11:18+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 2,
-      "symbol": "LT",
-      "name": "Larsen and Toubro",
+      "symbol": "TITAN",
+      "name": "Titan Company",
       "exchange": "NSE",
-      "ref_close": 4324.8,
-      "exp_ret_pct": 0.395,
-      "exp_close": 4341.9,
-      "target_price": 4357.61,
-      "stop_price": 4291.99,
-      "p_up": 0.656,
-      "quant_score": 0.4685,
-      "news_score": 0.6,
-      "combined": 0.5211,
+      "ref_close": 4800.0,
+      "exp_ret_pct": 0.505,
+      "exp_close": 4824.24,
+      "target_price": 4858.02,
+      "stop_price": 4741.98,
+      "p_up": 0.625,
+      "quant_score": 0.4297,
+      "news_score": 0.4,
+      "combined": 0.4178,
       "catalyst": "management",
-      "news_summary": "L&T shares rise after removing significant debt exposure, likely to support price in next session.",
+      "news_summary": "Titan Company gains in weak market, likely due to management performance.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.517,
+      "atr_pct": 2.418,
       "headlines": [
         {
-          "title": "Nvidia's Legal and Analyst Headwinds Mount as Shares Slip on Tradegate - AD HOC NEWS",
-          "source": "AD HOC NEWS",
-          "published": "2026-12-18T12:13:12+00:00"
+          "title": "Top gainers and losers, Dec 22: Asian Paints, SBI Life shares fall over 2%; Titan, JSW Steel gain 1% - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-22T16:31:12+00:00"
         },
         {
-          "title": "Sensex rebalancing today - Check potential inflows and outflows for these stocks - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-12-18T08:43:37+00:00"
+          "title": "Titan Company shares gain in weak market; Tata Group stock rallies over 9% in six months - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-22T15:11:12+00:00"
         },
         {
-          "title": "L&T Shares Rise After Hyderabad Metro Exit Removes Rs. 135 bn Debt - Construction World",
-          "source": "Construction World",
-          "published": "2026-12-18T06:01:32+00:00"
+          "title": "Canara Bank, Union Bank, Axis Bank among top losers as NIFTY Bank loses 3% in 5 days - What's hurting banking stocks? - Dailyhunt",
+          "source": "Dailyhunt",
+          "published": "2026-12-22T14:08:37+00:00"
         },
         {
-          "title": "Larsen & Toubro Limited (LT.NS) stock price, news, quote and history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "published": "2026-12-17T10:12:40+00:00"
+          "title": "Titan Company shares rise over 1% despite weak broader market - \uc7ac\uacbd\uc77c\ubcf4",
+          "source": "\uc7ac\uacbd\uc77c\ubcf4",
+          "published": "2026-12-22T13:06:07+00:00"
         },
         {
-          "title": "Buy Larsen and toubro Finance; target of Rs 370: ICICI Securities - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-17T07:26:29+00:00"
+          "title": "Titan Company, JSW Steel, Asian Paints, SBI Life top gainers and losers on Nifty and Sensex on Tuesday - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-22T11:50:54+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 3,
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharma",
+      "symbol": "TRENT",
+      "name": "Trent",
       "exchange": "NSE",
-      "ref_close": 2170.8,
-      "exp_ret_pct": 0.582,
-      "exp_close": 2183.44,
-      "target_price": 2195.09,
-      "stop_price": 2146.51,
-      "p_up": 0.656,
-      "quant_score": 0.6007,
-      "news_score": 0.4,
-      "combined": 0.5204,
-      "catalyst": "sector",
-      "news_summary": "Stocks in PSU banks and healthcare sectors perform well, positively impacting Sun Pharma.",
+      "ref_close": 3225.2,
+      "exp_ret_pct": 0.561,
+      "exp_close": 3243.31,
+      "target_price": 3270.48,
+      "stop_price": 3179.92,
+      "p_up": 0.62,
+      "quant_score": 0.5332,
+      "news_score": 0.2,
+      "combined": 0.3999,
+      "catalyst": "management",
+      "news_summary": "Mixed headlines; one management-related story, no significant company-specific news.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.238,
+      "atr_pct": 2.808,
       "headlines": [
         {
-          "title": "Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "published": "2026-12-18T13:30:00+00:00"
+          "title": "Severn Trent Plc Market Cap \u2013 BIVA:SVT/N - TradingView",
+          "source": "TradingView",
+          "published": "2026-12-22T15:57:25+00:00"
         },
         {
-          "title": "Top gainers and losers, Dec 18: BSE shares rally 9%, Sun Pharma surges 5%, IndiGo falls 2%; check list - Dailyhunt",
-          "source": "Dailyhunt",
-          "published": "2026-12-18T13:10:44+00:00"
+          "title": "Trent Limited Market Cap \u2013 NSE:TRENT - TradingView",
+          "source": "TradingView",
+          "published": "2026-12-22T14:47:50+00:00"
         },
         {
-          "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-18T12:28:27+00:00"
+          "title": "Trent Pheifer Cooks 1,353 Recipes from Ina Garten's Cookbooks, Shares Top 50 List - AOL.com",
+          "source": "AOL.com",
+          "published": "2026-12-22T13:51:40+00:00"
         },
         {
-          "title": "SUNPHARMA Share Price Today - Sun Pharmaceutical on NSE/BSE - scanx.trade",
-          "source": "scanx.trade",
-          "published": "2026-12-18T11:34:44+00:00"
+          "title": "Shriram Finance shares slip nearly 2% to close at Rs 866.90 - \uc7ac\uacbd\uc77c\ubcf4",
+          "source": "\uc7ac\uacbd\uc77c\ubcf4",
+          "published": "2026-12-22T10:45:09+00:00"
         },
         {
-          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
-          "source": "The Tribune",
-          "published": "2026-12-18T11:34:10+00:00"
+          "title": "New Stoke-on-Trent community hub hopes to boost support for locals facing debt - Stoke Nub News",
+          "source": "Stoke Nub News",
+          "published": "2026-12-22T10:32:51+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 4,
-      "symbol": "CIPLA",
-      "name": "Cipla",
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals",
       "exchange": "NSE",
-      "ref_close": 1589.5,
-      "exp_ret_pct": 0.489,
-      "exp_close": 1597.28,
-      "target_price": 1606.58,
-      "stop_price": 1572.42,
-      "p_up": 0.637,
-      "quant_score": 0.4924,
-      "news_score": 0.4,
-      "combined": 0.4554,
-      "catalyst": "regulatory",
-      "news_summary": "Cipla shareholders approve new director appointment, no immediate impact expected.",
+      "ref_close": 9611.5,
+      "exp_ret_pct": 0.276,
+      "exp_close": 9637.99,
+      "target_price": 9692.04,
+      "stop_price": 9530.96,
+      "p_up": 0.599,
+      "quant_score": 0.4148,
+      "news_score": 0.2,
+      "combined": 0.3289,
+      "catalyst": "management",
+      "news_summary": "Mixed headlines; recent launch of regenerative orthopaedics clinic seen positively.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.149,
+      "atr_pct": 1.676,
       "headlines": [
         {
-          "title": "Cipla - Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-18T12:49:08+00:00"
+          "title": "Apollo Hospitals Hyderabad launches regenerative orthopaedics clinic to detect joint problems early, pres - The Times of India",
+          "source": "The Times of India",
+          "published": "2026-12-22T12:01:00+00:00"
         },
         {
-          "title": "Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers - Upstox",
-          "source": "Upstox",
-          "published": "2026-12-18T10:20:04+00:00"
+          "title": "One Year of Asian Leadership: Apollo Hospitals Dr Rooma Sinha Advances Robotic Gynaecology Through Clinical Consensus, Research and Surgical Training - The Tribune",
+          "source": "The Tribune",
+          "published": "2026-12-22T11:40:33+00:00"
         },
         {
-          "title": "Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-18T09:04:03+00:00"
+          "title": "GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target - Livemint",
+          "source": "Livemint",
+          "published": "2026-12-22T10:33:00+00:00"
         },
         {
-          "title": "Stocks Radar: Tata Consultancy Services, Cipla, Mahindra & Mahindra And More - NDTV Profit",
-          "source": "NDTV Profit",
-          "published": "2026-12-18T08:29:14+00:00"
+          "title": "Dalal Street's 217-point fightback falls short as Sensex sheds 446 points - NewsDrum",
+          "source": "NewsDrum",
+          "published": "2026-12-22T10:30:56+00:00"
         },
         {
-          "title": "Cipla Ltd. Surges 3.35% to Day's High of Rs 1565 \u2014 Outperforms Sector by 1.39 Percentage Points - MarketsMojo",
-          "source": "MarketsMojo",
-          "published": "2026-12-18T07:18:27+00:00"
+          "title": "Apollo Hospitals APOLLOHOSP Trading Window Closure Jan 2027 - Kalkine India",
+          "source": "Kalkine India",
+          "published": "2026-12-22T10:25:00+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 5,
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
+      "symbol": "LT",
+      "name": "Larsen and Toubro",
       "exchange": "NSE",
-      "ref_close": 2540.0,
-      "exp_ret_pct": 0.678,
-      "exp_close": 2557.21,
-      "target_price": 2578.2,
-      "stop_price": 2501.8,
-      "p_up": 0.635,
-      "quant_score": 0.4843,
-      "news_score": 0.4,
-      "combined": 0.4506,
-      "catalyst": "other",
-      "news_summary": "Mixed headlines with no clear impact on TCS stock price.",
+      "ref_close": 4259.0,
+      "exp_ret_pct": 0.26,
+      "exp_close": 4270.07,
+      "target_price": 4293.59,
+      "stop_price": 4224.41,
+      "p_up": 0.596,
+      "quant_score": 0.4002,
+      "news_score": 0.2,
+      "combined": 0.3201,
+      "catalyst": "order win",
+      "news_summary": "Larsen & Toubro to acquire power firms for \u20b9662 crore in last 3 days",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 3.008,
+      "atr_pct": 1.624,
       "headlines": [
         {
-          "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest? - IndiaIPO",
-          "source": "IndiaIPO",
-          "published": "2026-12-18T14:34:31+00:00"
+          "title": "Larsen & Toubro to acquire full ownership of power boiler and turbine JV firms for \u20b9662 crore - CNBC TV18",
+          "source": "CNBC TV18",
+          "published": "2026-12-22T12:07:39+00:00"
         },
         {
-          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - The Tribune",
-          "source": "The Tribune",
-          "published": "2026-12-18T11:34:10+00:00"
+          "title": "Tech Mahindra vs LTIMindtree Share: Q2 FY27 and Yield Compared - Univest",
+          "source": "Univest",
+          "published": "2026-12-22T06:33:00+00:00"
         },
         {
-          "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "published": "2026-12-18T09:35:40+00:00"
+          "title": "Nvidia Acquires 14.04% Stake In L&T's AI Infrastructure Arm For Rs 218.6 Cr - TradingView",
+          "source": "TradingView",
+          "published": "2026-12-21T16:35:26+00:00"
         },
         {
-          "title": "MHADA and TCS to shape Maharashtra\u2019s rental housing future with AI and digital technology | EquityBulls - Howl.Link",
-          "source": "Howl.Link",
-          "published": "2026-12-18T09:03:07+00:00"
+          "title": "Groww Short Term Fund - Regular Plan - Weekly IDCW Payout - Alice Blue",
+          "source": "Alice Blue",
+          "published": "2026-12-21T11:22:29+00:00"
         },
         {
-          "title": "India IT Services: Brokerages see FY28 recovery after Accenture results; TCS among 5 stocks in focus - The Financial Express",
-          "source": "The Financial Express",
-          "published": "2026-12-18T08:59:21+00:00"
+          "title": "Nvidia's Washington Headache Broadens as Scott Presses Agencies for Megaspeed Files - AD HOC NEWS",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-20T16:22:26+00:00"
         }
       ],
       "low_conviction": false
@@ -240,29 +240,94 @@
   ],
   "scorecard": {
     "pick": {
-      "n": 4.0,
-      "direction_hit_rate": 0.5,
-      "avg_p_up_prior": 0.6705,
-      "avg_expected_pct": 0.6560000000000001,
-      "avg_actual_pct": -0.819,
-      "mean_abs_error_pp": 1.6714999999999998,
-      "avg_alpha_pct": -1.4609999999999999,
-      "target_hit_rate": 0.5,
-      "stop_hit_rate": 0.5
+      "n": 5.0,
+      "direction_hit_rate": 0.4,
+      "avg_p_up_prior": 0.6718,
+      "avg_expected_pct": 0.7062000000000002,
+      "avg_actual_pct": -0.828,
+      "mean_abs_error_pp": 1.6913999999999998,
+      "avg_alpha_pct": -1.2126,
+      "target_hit_rate": 0.4,
+      "stop_hit_rate": 0.6
     },
     "shadow": {
-      "n": 16.0,
-      "direction_hit_rate": 0.625,
-      "avg_p_up_prior": 0.6454375,
-      "avg_expected_pct": 0.56025,
-      "avg_actual_pct": 0.5430625,
-      "mean_abs_error_pp": 1.5363125,
-      "avg_alpha_pct": -0.09881250000000003,
-      "target_hit_rate": 0.5625,
-      "stop_hit_rate": 0.375
+      "n": 20.0,
+      "direction_hit_rate": 0.5,
+      "avg_p_up_prior": 0.6455500000000001,
+      "avg_expected_pct": 0.5554000000000001,
+      "avg_actual_pct": 0.11655000000000001,
+      "mean_abs_error_pp": 1.65415,
+      "avg_alpha_pct": -0.26785000000000003,
+      "target_hit_rate": 0.5,
+      "stop_hit_rate": 0.45
     }
   },
   "history": [
+    {
+      "target_date": "2026-12-21",
+      "rank": 1,
+      "symbol": "TECHM",
+      "exp_ret_pct": 0.907,
+      "act_ret_pct": -0.864,
+      "error_pp": -1.771,
+      "alpha_pct": -0.219,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.677
+    },
+    {
+      "target_date": "2026-12-21",
+      "rank": 2,
+      "symbol": "LT",
+      "exp_ret_pct": 0.395,
+      "act_ret_pct": -0.805,
+      "error_pp": -1.2,
+      "alpha_pct": -0.159,
+      "dir_hit": 0.0,
+      "target_hit": 1.0,
+      "stop_hit": 1.0,
+      "p_up": 0.656
+    },
+    {
+      "target_date": "2026-12-21",
+      "rank": 3,
+      "symbol": "SUNPHARMA",
+      "exp_ret_pct": 0.582,
+      "act_ret_pct": -0.498,
+      "error_pp": -1.08,
+      "alpha_pct": 0.148,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 0.0,
+      "p_up": 0.656
+    },
+    {
+      "target_date": "2026-12-21",
+      "rank": 4,
+      "symbol": "CIPLA",
+      "exp_ret_pct": 0.489,
+      "act_ret_pct": -4.02,
+      "error_pp": -4.509,
+      "alpha_pct": -3.375,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.637
+    },
+    {
+      "target_date": "2026-12-21",
+      "rank": 5,
+      "symbol": "TCS",
+      "exp_ret_pct": 0.678,
+      "act_ret_pct": -1.035,
+      "error_pp": -1.713,
+      "alpha_pct": -0.39,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.635
+    },
     {
       "target_date": "2026-12-18",
       "rank": 1,
@@ -524,5 +589,5 @@
       "p_up": 0.627
     }
   ],
-  "asof_date": "2026-12-18"
+  "asof_date": "2026-12-22"
 }
