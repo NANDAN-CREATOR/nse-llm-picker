@@ -1,214 +1,68 @@
 {
-  "generated_at": "2026-12-23T23:38:03.091600+05:30",
-  "target_date": "2026-12-24",
+  "generated_at": "2026-12-24T23:27:15.267875+05:30",
+  "target_date": "2026-12-28",
   "picks": [
     {
       "rank": 1,
-      "symbol": "CIPLA",
-      "name": "Cipla",
+      "symbol": "ETERNAL",
+      "name": "Eternal Zomato",
       "exchange": "NSE",
-      "ref_close": 1564.5,
-      "exp_ret_pct": 0.752,
-      "exp_close": 1576.26,
-      "target_price": 1583.42,
-      "stop_price": 1545.58,
-      "p_up": 0.687,
-      "quant_score": 0.6363,
+      "ref_close": 407.15,
+      "exp_ret_pct": 0.634,
+      "exp_close": 409.73,
+      "target_price": 412.13,
+      "stop_price": 402.17,
+      "p_up": 0.655,
+      "quant_score": 0.4635,
       "news_score": 0.6,
-      "combined": 0.6218,
-      "catalyst": "earnings",
-      "news_summary": "Cipla gains from positive earnings reports and strong market performance.",
+      "combined": 0.5181,
+      "catalyst": "management",
+      "news_summary": "Eternal Zomato set for growth with buy recommendations and strong earnings expectations.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.418,
+      "atr_pct": 2.448,
       "headlines": [
         {
-          "title": "Half Yearly Results, Half yearly Earnings for Sillverton Industrie - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-23T15:26:18+00:00"
+          "title": "Stock Of The Day \n\nBuy Eternal Futures:\nSL 395 Tgt 413, 417, 420\nExpect huge Biz on Year end \n\nBuy Fortis Health Futures:\nSL 870 Tgt 915, 925, 935\nStock ran 3% yesterday so 'Buy On Dips'\n\nSell Paytm Futures:\nSL 1680 Tgt 1630, 1610, 1590\nUPI MDR rollout put on hold\n\nBuy PVR (Cash):\nSL 1645 Tgt 1790, 1805, 1825\nKing to release today, opening day collection expected at Rs 50-55 Cr\nAvengers Doomsday collection also strong  \n\n#StockOfTheDay #Eternal #FortisHealthcare #Paytm #PVRINOX #AnilSinghvi #StockMarket #ZeeBusiness - Facebook",
+          "source": "Facebook",
+          "published": "2026-12-24T03:56:27+00:00"
         },
         {
-          "title": "Top gainers and losers, Dec 23: Cipla, Eternal shares surge 3%, TechM falls 3%, Max Health down 2% - Dailyhunt",
-          "source": "Dailyhunt",
-          "published": "2026-12-23T13:34:58+00:00"
-        },
-        {
-          "title": "Cipla, Eternal, Tech Mahindra, Max Healthcare top gainers and losers on Nifty and Sensex on Wednesday - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-23T12:39:48+00:00"
-        },
-        {
-          "title": "Cipla shares surge over 3 percent defying broader market weakness - \uc7ac\uacbd\uc77c\ubcf4",
-          "source": "\uc7ac\uacbd\uc77c\ubcf4",
-          "published": "2026-12-23T10:30:14+00:00"
-        },
-        {
-          "title": "Market wrap, Dec 23: NIFTY50 ends at 25,526, SENSEX closes 130 points higher; Cipla, Eternal lead top gainers - Upstox",
-          "source": "Upstox",
-          "published": "2026-12-23T10:21:59+00:00"
+          "title": "Zee Business. . \u0938\u094b\u0932\u0930 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u0932\u094c\u091f\u0940 \u091a\u092e\u0915! \n\n4 \u091c\u0928\u0935\u0930\u0940 2027 \u0938\u0947 \u092b\u093f\u0930 \u0916\u0941\u0932\u0947\u0917\u093e PM Surya Ghar \u092a\u094b\u0930\u094d\u091f\u0932\n\nWaaree Energies, IREDA \u0914\u0930 Premier Energies \u0915\u0947 \u0936\u0947\u092f\u0930\u094b\u0902 \u092e\u0947\u0902 \u0924\u0947\u091c\u0940\n\n\u20b927,455 \u0915\u0930\u094b\u0921\u093c \u0915\u0947 \u0905\u0924\u093f\u0930\u093f\u0915\u094d\u0924 \u092b\u0902\u0921 \u0938\u0947 \u0938\u094b\u0932\u0930 \u0915\u0902\u092a\u0928\u093f\u092f\u094b\u0902 \u0915\u094b \u0915\u093f\u0924\u0928\u093e \u0939\u094b\u0917\u093e \u092b\u093e\u092f\u0926\u093e?\n\n#SolarStocks #PMSuryaGhar #WaareeEnergies #IREDA #PremierEnergies #ZeeBusiness - Facebook",
+          "source": "Facebook",
+          "published": "2026-12-23T09:18:28+00:00"
         }
       ],
       "low_conviction": false
     },
     {
       "rank": 2,
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharma",
-      "exchange": "NSE",
-      "ref_close": 2154.0,
-      "exp_ret_pct": 0.569,
-      "exp_close": 2166.26,
-      "target_price": 2177.18,
-      "stop_price": 2130.82,
-      "p_up": 0.659,
-      "quant_score": 0.6151,
-      "news_score": 0.4,
-      "combined": 0.5291,
-      "catalyst": "management",
-      "news_summary": "Mixed headlines, mostly industry updates; moderate positive sentiment from management guidance.",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.152,
-      "headlines": [
-        {
-          "title": "Half Yearly Results, Half yearly Earnings for Sillverton Industrie - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-23T15:26:18+00:00"
-        },
-        {
-          "title": "Sun Pharma Retains FY27 Growth Guidance Despite US Business Slowdown; What's Driving Its Growth Outlook? - Trade Brains",
-          "source": "Trade Brains",
-          "published": "2026-12-23T13:30:37+00:00"
-        },
-        {
-          "title": "Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "source": "Yahoo! Finance Canada",
-          "published": "2026-12-23T10:41:37+00:00"
-        },
-        {
-          "title": "Pharma up 38%, railways down 30%: How 2026 split India\u2019s stock market - Upstox",
-          "source": "Upstox",
-          "published": "2026-12-23T09:17:46+00:00"
-        },
-        {
-          "title": "Pharma Stocks Outlook: Which 4 Stocks Are Leading The Rally | Chandan Taparia's Analysis - Business Today",
-          "source": "Business Today",
-          "published": "2026-12-23T05:58:03+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
-      "rank": 3,
-      "symbol": "TITAN",
-      "name": "Titan Company",
-      "exchange": "NSE",
-      "ref_close": 4845.0,
-      "exp_ret_pct": 0.525,
-      "exp_close": 4870.41,
-      "target_price": 4902.05,
-      "stop_price": 4787.95,
-      "p_up": 0.634,
-      "quant_score": 0.4757,
-      "news_score": 0.4,
-      "combined": 0.4454,
-      "catalyst": "order win",
-      "news_summary": "Mixed headlines, few recent company-specific updates; likely stable price next session.",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.355,
-      "headlines": [
-        {
-          "title": "Titan Company TITAN Trading Window Closure December 2026 - Kalkine India",
-          "source": "Kalkine India",
-          "published": "2026-12-23T13:34:00+00:00"
-        },
-        {
-          "title": "Three stock picks for December 23 as Mehul Kothari flags Titan, Infosys and Avanti Feeds - rajasthan.economictimes.indiatimes.com",
-          "source": "rajasthan.economictimes.indiatimes.com",
-          "published": "2026-12-23T09:46:32+00:00"
-        },
-        {
-          "title": "Titan Company Share Price - Upstox",
-          "source": "Upstox",
-          "published": "2026-12-23T04:51:45+00:00"
-        },
-        {
-          "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-23T02:56:36+00:00"
-        },
-        {
-          "title": "Top stocks to buy today: Stock recommendations for December 23, 2026; check list - The Times of India",
-          "source": "The Times of India",
-          "published": "2026-12-23T02:55:00+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
-      "rank": 4,
-      "symbol": "EICHERMOT",
-      "name": "Eicher Motors",
-      "exchange": "NSE",
-      "ref_close": 8404.0,
-      "exp_ret_pct": 0.398,
-      "exp_close": 8437.47,
-      "target_price": 8479.7,
-      "stop_price": 8328.3,
-      "p_up": 0.633,
-      "quant_score": 0.337,
-      "news_score": 0.6,
-      "combined": 0.4422,
-      "catalyst": "order win",
-      "news_summary": "Eicher Motors invests in Bounce operator, boosting electric two-wheeler market interest.",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.801,
-      "headlines": [
-        {
-          "title": "Eicher Motors shares in focus as firm invests \u20b943 crore in Bounce operator WickedRide for acquiring up to 4.8% stake - Dailyhunt",
-          "source": "Dailyhunt",
-          "published": "2026-12-23T16:13:25+00:00"
-        },
-        {
-          "title": "Income Tax Dept urges taxpayers to disclose foreign assets by 31 December: Here's what FAST-DS 2026 scheme offers - Livemint",
-          "source": "Livemint",
-          "published": "2026-12-23T15:01:16+00:00"
-        },
-        {
-          "title": "Royal Enfield parent Eicher Motors to invest Rs 43 crore in Bounce, eyes electric two-wheeler market - Zee Business",
-          "source": "Zee Business",
-          "published": "2026-12-23T14:08:52+00:00"
-        },
-        {
-          "title": "Stocks to Watch for December 24: TCS, Bharat Electronics, Eicher Motors and more - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-12-23T13:35:23+00:00"
-        },
-        {
-          "title": "BCCI shares 1,188-player replacement list with IPL franchises; Jake Fraser-McGurk, Kusal Mendis left out after PSL moves - Livemint",
-          "source": "Livemint",
-          "published": "2026-12-23T12:57:20+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
-      "rank": 5,
       "symbol": "LT",
       "name": "Larsen and Toubro",
       "exchange": "NSE",
-      "ref_close": 4285.4,
-      "exp_ret_pct": 0.315,
-      "exp_close": 4298.91,
-      "target_price": 4320.92,
-      "stop_price": 4249.88,
-      "p_up": 0.614,
-      "quant_score": 0.367,
+      "ref_close": 4220.0,
+      "exp_ret_pct": 0.344,
+      "exp_close": 4234.52,
+      "target_price": 4256.64,
+      "stop_price": 4183.36,
+      "p_up": 0.619,
+      "quant_score": 0.3939,
       "news_score": 0.4,
-      "combined": 0.3802,
+      "combined": 0.3963,
       "catalyst": "order win",
-      "news_summary": "Larsen & Toubro to acquire stakes in power-equipment ventures; no immediate impact expected.",
+      "news_summary": "Larsen & Toubro to acquire stakes in power-equipment ventures, expected to boost revenue",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.658,
+      "atr_pct": 1.736,
       "headlines": [
+        {
+          "title": "LTM Limited NSE:LTM Postal Ballot Result Director Appointment - Kalkine India",
+          "source": "Kalkine India",
+          "published": "2026-12-24T14:03:00+00:00"
+        },
+        {
+          "title": "Service Tax: Demand on construction of residential complex set aside where contract involved supply of goods - CESTAT Bangalore - CAclubindia",
+          "source": "CAclubindia",
+          "published": "2026-12-24T08:57:00+00:00"
+        },
         {
           "title": "Sensex drops below 83,000 as financial shares retreat and oil rises - Goa Chronicle",
           "source": "Goa Chronicle",
@@ -223,16 +77,147 @@
           "title": "Stocks in Focus: HG Infra Engineering, NBCC India, and Others - Equitypandit",
           "source": "Equitypandit",
           "published": "2026-12-23T04:20:00+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 3,
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel",
+      "exchange": "NSE",
+      "ref_close": 1309.4,
+      "exp_ret_pct": 0.367,
+      "exp_close": 1314.21,
+      "target_price": 1321.98,
+      "stop_price": 1296.82,
+      "p_up": 0.615,
+      "quant_score": 0.504,
+      "news_score": 0.2,
+      "combined": 0.3824,
+      "catalyst": "order win",
+      "news_summary": "JSW Steel receives LOI from JSW Utkal Steel, likely boosts short-term sentiment.",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 1.922,
+      "headlines": [
+        {
+          "title": "Qualitek Labs Ltd receives LoI from JSW Utkal Steel Ltd | EquityBulls - Howl.link",
+          "source": "Howl.link",
+          "published": "2026-12-24T16:30:47+00:00"
         },
         {
-          "title": "Stocks to Watch Today: Ion Exchange, NBCC, Vedanta Aluminium, HG Infra Engg, Svatantra Microfin,... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published": "2026-12-23T01:51:03+00:00"
+          "title": "Rewind 2026: Adani Enterprises, Bajaj Finance lead India's mega fundraises - IndiaIPO",
+          "source": "IndiaIPO",
+          "published": "2026-12-24T10:35:21+00:00"
         },
         {
-          "title": "Stock Picks Today: L&T, Dr. Reddy's, City Union Bank, BrainBees Solutions, JSW Cement And More On Brokerages' Radar - NDTV Profit",
-          "source": "NDTV Profit",
-          "published": "2026-12-23T01:11:37+00:00"
+          "title": "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history - Livemint",
+          "source": "Livemint",
+          "published": "2026-12-24T09:05:27+00:00"
+        },
+        {
+          "title": "Half Yearly Results, Half yearly Earnings for R.K. Fashion Access. - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-24T08:23:34+00:00"
+        },
+        {
+          "title": "Metal sector stocks today, December 24: Vedanta Oil and Gas falls 3.44%, Welspun Corp drops 1.57%; MOIL gains 1.13% - Business Upturn",
+          "source": "Business Upturn",
+          "published": "2026-12-24T05:13:44+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 4,
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank",
+      "exchange": "NSE",
+      "ref_close": 1630.0,
+      "exp_ret_pct": 0.293,
+      "exp_close": 1634.78,
+      "target_price": 1643.15,
+      "stop_price": 1616.85,
+      "p_up": 0.609,
+      "quant_score": 0.339,
+      "news_score": 0.4,
+      "combined": 0.3634,
+      "catalyst": "employee_stock_option_scheme",
+      "news_summary": "ICICI Bank sees open interest surge signaling potential price gains.",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 1.613,
+      "headlines": [
+        {
+          "title": "RIL - HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-24T11:45:28+00:00"
+        },
+        {
+          "title": "ICICI Bank Share Price Prediction for Monday: Key Levels for 28 Dec 2026 - Univest",
+          "source": "Univest",
+          "published": "2026-12-24T10:40:00+00:00"
+        },
+        {
+          "title": "stock insights iifl finance biocon support icici bank dec24 - Zee Business",
+          "source": "Zee Business",
+          "published": "2026-12-24T09:54:01+00:00"
+        },
+        {
+          "title": "Santa Picks: Anil Singhvi\u2019s top stock recommendations this Christmas \u2013 ICICI Bank, Bajaj Finance, IIFL Finance and more - Zee Business",
+          "source": "Zee Business",
+          "published": "2026-12-24T09:50:26+00:00"
+        },
+        {
+          "title": "Yes Bank shares zoom 10%, cross Rs 20 despite market gloom. Who's playing Santa to shareholders? - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-24T09:31:24+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 5,
+      "symbol": "CIPLA",
+      "name": "Cipla",
+      "exchange": "NSE",
+      "ref_close": 1536.6,
+      "exp_ret_pct": 0.388,
+      "exp_close": 1542.56,
+      "target_price": 1555.63,
+      "stop_price": 1517.57,
+      "p_up": 0.594,
+      "quant_score": 0.5218,
+      "news_score": 0.0,
+      "combined": 0.3131,
+      "catalyst": "none",
+      "news_summary": "No clear positive or negative catalyst identified in recent headlines.",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 2.477,
+      "headlines": [
+        {
+          "title": "Cipla shares drop over 1% on Thursday amidst broader market decline - \uc7ac\uacbd\uc77c\ubcf4",
+          "source": "\uc7ac\uacbd\uc77c\ubcf4",
+          "published": "2026-12-24T12:53:08+00:00"
+        },
+        {
+          "title": "Cipla vs Ajanta Pharma Share: Q2 FY27 Compared - Univest",
+          "source": "Univest",
+          "published": "2026-12-24T10:42:00+00:00"
+        },
+        {
+          "title": "F&O Radar: Bull Call Spread strategy for Cipla shares this week - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-24T06:08:58+00:00"
+        },
+        {
+          "title": "Zetwerk Manufactur Yearly results, Financial Summary - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-24T03:31:33+00:00"
+        },
+        {
+          "title": "Investec raises Cipla share price target by 20%; Here's what will drive growth going forward - CNBC TV18",
+          "source": "CNBC TV18",
+          "published": "2026-12-24T03:24:46+00:00"
         }
       ],
       "low_conviction": false
@@ -240,29 +225,94 @@
   ],
   "scorecard": {
     "pick": {
-      "n": 6.0,
-      "direction_hit_rate": 0.5,
-      "avg_p_up_prior": 0.6706666666666666,
-      "avg_expected_pct": 0.6866666666666669,
-      "avg_actual_pct": -0.6589999999999999,
-      "mean_abs_error_pp": 1.4766666666666666,
-      "avg_alpha_pct": -1.2126,
-      "target_hit_rate": 0.3333333333333333,
-      "stop_hit_rate": 0.5
+      "n": 7.0,
+      "direction_hit_rate": 0.42857142857142855,
+      "avg_p_up_prior": 0.673,
+      "avg_expected_pct": 0.6960000000000001,
+      "avg_actual_pct": -0.8195714285714286,
+      "mean_abs_error_pp": 1.627857142857143,
+      "avg_alpha_pct": -1.1473333333333333,
+      "target_hit_rate": 0.2857142857142857,
+      "stop_hit_rate": 0.5714285714285714
     },
     "shadow": {
-      "n": 24.0,
-      "direction_hit_rate": 0.5,
-      "avg_p_up_prior": 0.639625,
-      "avg_expected_pct": 0.5295833333333334,
-      "avg_actual_pct": 0.07891666666666673,
-      "mean_abs_error_pp": 1.5294166666666669,
-      "avg_alpha_pct": -0.26785000000000003,
-      "target_hit_rate": 0.4583333333333333,
-      "stop_hit_rate": 0.4166666666666667
+      "n": 28.0,
+      "direction_hit_rate": 0.42857142857142855,
+      "avg_p_up_prior": 0.6389642857142858,
+      "avg_expected_pct": 0.5184642857142857,
+      "avg_actual_pct": -0.10599999999999994,
+      "mean_abs_error_pp": 1.5491071428571428,
+      "avg_alpha_pct": -0.26545833333333335,
+      "target_hit_rate": 0.39285714285714285,
+      "stop_hit_rate": 0.4642857142857143
     }
   },
   "history": [
+    {
+      "target_date": "2026-12-24",
+      "rank": 1,
+      "symbol": "CIPLA",
+      "exp_ret_pct": 0.752,
+      "act_ret_pct": -1.783,
+      "error_pp": -2.535,
+      "alpha_pct": -0.821,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.687
+    },
+    {
+      "target_date": "2026-12-24",
+      "rank": 2,
+      "symbol": "SUNPHARMA",
+      "exp_ret_pct": 0.569,
+      "act_ret_pct": -1.091,
+      "error_pp": -1.66,
+      "alpha_pct": -0.129,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.659
+    },
+    {
+      "target_date": "2026-12-24",
+      "rank": 3,
+      "symbol": "TITAN",
+      "exp_ret_pct": 0.525,
+      "act_ret_pct": -1.424,
+      "error_pp": -1.949,
+      "alpha_pct": -0.462,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.634
+    },
+    {
+      "target_date": "2026-12-24",
+      "rank": 4,
+      "symbol": "EICHERMOT",
+      "exp_ret_pct": 0.398,
+      "act_ret_pct": -0.821,
+      "error_pp": -1.219,
+      "alpha_pct": 0.141,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 0.0,
+      "p_up": 0.633
+    },
+    {
+      "target_date": "2026-12-24",
+      "rank": 5,
+      "symbol": "LT",
+      "exp_ret_pct": 0.315,
+      "act_ret_pct": -1.526,
+      "error_pp": -1.841,
+      "alpha_pct": -0.564,
+      "dir_hit": 0.0,
+      "target_hit": 0.0,
+      "stop_hit": 1.0,
+      "p_up": 0.614
+    },
     {
       "target_date": "2026-12-23",
       "rank": 1,
@@ -654,5 +704,5 @@
       "p_up": 0.627
     }
   ],
-  "asof_date": "2026-12-23"
+  "asof_date": "2026-12-24"
 }
