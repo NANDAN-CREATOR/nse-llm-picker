@@ -1,26 +1,172 @@
 {
-  "generated_at": "2026-12-24T23:27:15.267875+05:30",
+  "generated_at": "2026-12-25T23:46:40.026629+05:30",
   "target_date": "2026-12-28",
   "picks": [
     {
       "rank": 1,
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel",
+      "exchange": "NSE",
+      "ref_close": 1309.4,
+      "exp_ret_pct": 0.445,
+      "exp_close": 1315.22,
+      "target_price": 1321.98,
+      "stop_price": 1296.82,
+      "p_up": 0.639,
+      "quant_score": 0.5044,
+      "news_score": 0.4,
+      "combined": 0.4626,
+      "catalyst": "management",
+      "news_summary": "JSW Steel's earnings growth and capacity plan update may influence next session's price",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 1.922,
+      "headlines": [
+        {
+          "title": "Nifty Metal Index Gains in 2026: Which Stocks Outperformed and Underperformed the Index? - Trade Brains",
+          "source": "Trade Brains",
+          "published": "2026-12-25T13:30:37+00:00"
+        },
+        {
+          "title": "Lippi Systems Nine Monthly Results, Nine Monthly Earnings for Lippi Systems - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-25T11:02:27+00:00"
+        },
+        {
+          "title": "Key facts: JSW Steel EBITDA up 36%; joins capacity plan; stake sold in 2026 block deal - TradingView",
+          "source": "TradingView",
+          "published": "2026-12-25T02:00:00+00:00"
+        },
+        {
+          "title": "Compare ISMT with - Equitymaster",
+          "source": "Equitymaster",
+          "published": "2026-12-25T00:44:06+00:00"
+        },
+        {
+          "title": "Rama Steel Tubes promoters hold 58.72 crore shares unencumbered in FY26 - scanx.trade",
+          "source": "scanx.trade",
+          "published": "2026-12-24T23:40:24+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 2,
+      "symbol": "LT",
+      "name": "Larsen and Toubro",
+      "exchange": "NSE",
+      "ref_close": 4220.0,
+      "exp_ret_pct": 0.344,
+      "exp_close": 4234.53,
+      "target_price": 4256.64,
+      "stop_price": 4183.36,
+      "p_up": 0.619,
+      "quant_score": 0.3942,
+      "news_score": 0.4,
+      "combined": 0.3965,
+      "catalyst": "order win",
+      "news_summary": "Larsen and Toubro wins bid for AMCA fighter jet programme",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 1.736,
+      "headlines": [
+        {
+          "title": "Bharat Forge-led consortium wins L1 bid for India's indigenous AMCA fighter jet programme - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-25T11:45:01+00:00"
+        },
+        {
+          "title": "Vertis Infrastructure Trust Files for Public InvIT IPO with Sebi - Rediff Money",
+          "source": "Rediff Money",
+          "published": "2026-12-25T11:00:22+00:00"
+        },
+        {
+          "title": "LTM Limited NSE:LTM Postal Ballot Result Director Appointment - Kalkine India",
+          "source": "Kalkine India",
+          "published": "2026-12-24T14:03:00+00:00"
+        },
+        {
+          "title": "Who Makes Up the Top Ten of the iShares India 50 ETF (NASDAQ:INDY)? - Kalkine",
+          "source": "Kalkine",
+          "published": "2026-12-23T11:53:00+00:00"
+        },
+        {
+          "title": "Sensex drops below 83,000 as financial shares retreat and oil rises - Goa Chronicle",
+          "source": "Goa Chronicle",
+          "published": "2026-12-23T05:28:19+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 3,
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank",
+      "exchange": "NSE",
+      "ref_close": 1630.0,
+      "exp_ret_pct": 0.293,
+      "exp_close": 1634.78,
+      "target_price": 1643.15,
+      "stop_price": 1616.85,
+      "p_up": 0.609,
+      "quant_score": 0.3393,
+      "news_score": 0.4,
+      "combined": 0.3636,
+      "catalyst": "management",
+      "news_summary": "Mixed headlines, some positive for ICICI Bank's management but no clear catalyst.",
+      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
+      "atr_pct": 1.613,
+      "headlines": [
+        {
+          "title": "IBN Stock Price and Chart \u2014 NYSE:IBN - TradingView",
+          "source": "TradingView",
+          "published": "2026-12-25T10:08:01+00:00"
+        },
+        {
+          "title": "ICICI Bank - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4% - The Economic Times",
+          "source": "The Economic Times",
+          "published": "2026-12-25T09:09:07+00:00"
+        },
+        {
+          "title": "Top 10 Stocks For Intraday Trading In India December 2026 - Samco",
+          "source": "Samco",
+          "published": "2026-12-25T06:51:01+00:00"
+        },
+        {
+          "title": "Top 12 Bank Stocks To Buy In India December 2026 - Samco",
+          "source": "Samco",
+          "published": "2026-12-25T06:50:59+00:00"
+        },
+        {
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027 - Livemint",
+          "source": "Livemint",
+          "published": "2026-12-25T05:38:37+00:00"
+        }
+      ],
+      "low_conviction": false
+    },
+    {
+      "rank": 4,
       "symbol": "ETERNAL",
       "name": "Eternal Zomato",
       "exchange": "NSE",
       "ref_close": 407.15,
-      "exp_ret_pct": 0.634,
-      "exp_close": 409.73,
+      "exp_ret_pct": 0.439,
+      "exp_close": 408.94,
       "target_price": 412.13,
       "stop_price": 402.17,
-      "p_up": 0.655,
-      "quant_score": 0.4635,
-      "news_score": 0.6,
-      "combined": 0.5181,
+      "p_up": 0.607,
+      "quant_score": 0.4637,
+      "news_score": 0.2,
+      "combined": 0.3582,
       "catalyst": "management",
-      "news_summary": "Eternal Zomato set for growth with buy recommendations and strong earnings expectations.",
+      "news_summary": "Eternal Zomato set for moderate increase due to bullish management comments and upcoming King release.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
       "atr_pct": 2.448,
       "headlines": [
+        {
+          "title": "Indian shares post worst week in 2 months on rate, oil woes - Reuters",
+          "source": "Reuters",
+          "published": "2026-12-24T10:32:13+00:00"
+        },
         {
           "title": "Stock Of The Day \n\nBuy Eternal Futures:\nSL 395 Tgt 413, 417, 420\nExpect huge Biz on Year end \n\nBuy Fortis Health Futures:\nSL 870 Tgt 915, 925, 935\nStock ran 3% yesterday so 'Buy On Dips'\n\nSell Paytm Futures:\nSL 1680 Tgt 1630, 1610, 1590\nUPI MDR rollout put on hold\n\nBuy PVR (Cash):\nSL 1645 Tgt 1790, 1805, 1825\nKing to release today, opening day collection expected at Rs 50-55 Cr\nAvengers Doomsday collection also strong  \n\n#StockOfTheDay #Eternal #FortisHealthcare #Paytm #PVRINOX #AnilSinghvi #StockMarket #ZeeBusiness - Facebook",
           "source": "Facebook",
@@ -35,189 +181,48 @@
       "low_conviction": false
     },
     {
-      "rank": 2,
-      "symbol": "LT",
-      "name": "Larsen and Toubro",
-      "exchange": "NSE",
-      "ref_close": 4220.0,
-      "exp_ret_pct": 0.344,
-      "exp_close": 4234.52,
-      "target_price": 4256.64,
-      "stop_price": 4183.36,
-      "p_up": 0.619,
-      "quant_score": 0.3939,
-      "news_score": 0.4,
-      "combined": 0.3963,
-      "catalyst": "order win",
-      "news_summary": "Larsen & Toubro to acquire stakes in power-equipment ventures, expected to boost revenue",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.736,
-      "headlines": [
-        {
-          "title": "LTM Limited NSE:LTM Postal Ballot Result Director Appointment - Kalkine India",
-          "source": "Kalkine India",
-          "published": "2026-12-24T14:03:00+00:00"
-        },
-        {
-          "title": "Service Tax: Demand on construction of residential complex set aside where contract involved supply of goods - CESTAT Bangalore - CAclubindia",
-          "source": "CAclubindia",
-          "published": "2026-12-24T08:57:00+00:00"
-        },
-        {
-          "title": "Sensex drops below 83,000 as financial shares retreat and oil rises - Goa Chronicle",
-          "source": "Goa Chronicle",
-          "published": "2026-12-23T05:28:19+00:00"
-        },
-        {
-          "title": "Larsen & Toubro to buy Mitsubishi stakes in two power-equipment ventures - Goa Chronicle",
-          "source": "Goa Chronicle",
-          "published": "2026-12-23T05:28:15+00:00"
-        },
-        {
-          "title": "Stocks in Focus: HG Infra Engineering, NBCC India, and Others - Equitypandit",
-          "source": "Equitypandit",
-          "published": "2026-12-23T04:20:00+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
-      "rank": 3,
-      "symbol": "JSWSTEEL",
-      "name": "JSW Steel",
-      "exchange": "NSE",
-      "ref_close": 1309.4,
-      "exp_ret_pct": 0.367,
-      "exp_close": 1314.21,
-      "target_price": 1321.98,
-      "stop_price": 1296.82,
-      "p_up": 0.615,
-      "quant_score": 0.504,
-      "news_score": 0.2,
-      "combined": 0.3824,
-      "catalyst": "order win",
-      "news_summary": "JSW Steel receives LOI from JSW Utkal Steel, likely boosts short-term sentiment.",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.922,
-      "headlines": [
-        {
-          "title": "Qualitek Labs Ltd receives LoI from JSW Utkal Steel Ltd | EquityBulls - Howl.link",
-          "source": "Howl.link",
-          "published": "2026-12-24T16:30:47+00:00"
-        },
-        {
-          "title": "Rewind 2026: Adani Enterprises, Bajaj Finance lead India's mega fundraises - IndiaIPO",
-          "source": "IndiaIPO",
-          "published": "2026-12-24T10:35:21+00:00"
-        },
-        {
-          "title": "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history - Livemint",
-          "source": "Livemint",
-          "published": "2026-12-24T09:05:27+00:00"
-        },
-        {
-          "title": "Half Yearly Results, Half yearly Earnings for R.K. Fashion Access. - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-24T08:23:34+00:00"
-        },
-        {
-          "title": "Metal sector stocks today, December 24: Vedanta Oil and Gas falls 3.44%, Welspun Corp drops 1.57%; MOIL gains 1.13% - Business Upturn",
-          "source": "Business Upturn",
-          "published": "2026-12-24T05:13:44+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
-      "rank": 4,
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank",
-      "exchange": "NSE",
-      "ref_close": 1630.0,
-      "exp_ret_pct": 0.293,
-      "exp_close": 1634.78,
-      "target_price": 1643.15,
-      "stop_price": 1616.85,
-      "p_up": 0.609,
-      "quant_score": 0.339,
-      "news_score": 0.4,
-      "combined": 0.3634,
-      "catalyst": "employee_stock_option_scheme",
-      "news_summary": "ICICI Bank sees open interest surge signaling potential price gains.",
-      "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 1.613,
-      "headlines": [
-        {
-          "title": "RIL - HDFC Mutual Fund: Eternal, SBI, Bharti Airtel among top 10 stock holdings in November - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-24T11:45:28+00:00"
-        },
-        {
-          "title": "ICICI Bank Share Price Prediction for Monday: Key Levels for 28 Dec 2026 - Univest",
-          "source": "Univest",
-          "published": "2026-12-24T10:40:00+00:00"
-        },
-        {
-          "title": "stock insights iifl finance biocon support icici bank dec24 - Zee Business",
-          "source": "Zee Business",
-          "published": "2026-12-24T09:54:01+00:00"
-        },
-        {
-          "title": "Santa Picks: Anil Singhvi\u2019s top stock recommendations this Christmas \u2013 ICICI Bank, Bajaj Finance, IIFL Finance and more - Zee Business",
-          "source": "Zee Business",
-          "published": "2026-12-24T09:50:26+00:00"
-        },
-        {
-          "title": "Yes Bank shares zoom 10%, cross Rs 20 despite market gloom. Who's playing Santa to shareholders? - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-24T09:31:24+00:00"
-        }
-      ],
-      "low_conviction": false
-    },
-    {
       "rank": 5,
-      "symbol": "CIPLA",
-      "name": "Cipla",
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharma",
       "exchange": "NSE",
-      "ref_close": 1536.6,
-      "exp_ret_pct": 0.388,
-      "exp_close": 1542.56,
-      "target_price": 1555.63,
-      "stop_price": 1517.57,
-      "p_up": 0.594,
-      "quant_score": 0.5218,
-      "news_score": 0.0,
-      "combined": 0.3131,
-      "catalyst": "none",
-      "news_summary": "No clear positive or negative catalyst identified in recent headlines.",
+      "ref_close": 2130.5,
+      "exp_ret_pct": 0.342,
+      "exp_close": 2137.79,
+      "target_price": 2153.31,
+      "stop_price": 2107.69,
+      "p_up": 0.596,
+      "quant_score": 0.6663,
+      "news_score": -0.2,
+      "combined": 0.3198,
+      "catalyst": "management",
+      "news_summary": "Sun Pharma shares decline due to broader market weakness and management-related issues.",
       "news_engine": "Qwen/Qwen2.5-3B-Instruct",
-      "atr_pct": 2.477,
+      "atr_pct": 2.141,
       "headlines": [
         {
-          "title": "Cipla shares drop over 1% on Thursday amidst broader market decline - \uc7ac\uacbd\uc77c\ubcf4",
-          "source": "\uc7ac\uacbd\uc77c\ubcf4",
-          "published": "2026-12-24T12:53:08+00:00"
+          "title": "Top 14 Pharma Stocks To Buy In India December 2026 - Samco",
+          "source": "Samco",
+          "published": "2026-12-25T06:50:58+00:00"
         },
         {
-          "title": "Cipla vs Ajanta Pharma Share: Q2 FY27 Compared - Univest",
-          "source": "Univest",
-          "published": "2026-12-24T10:42:00+00:00"
+          "title": "Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-25T01:03:55+00:00"
         },
         {
-          "title": "F&O Radar: Bull Call Spread strategy for Cipla shares this week - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-24T06:08:58+00:00"
+          "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Livemint",
+          "source": "Livemint",
+          "published": "2026-12-24T19:41:29+00:00"
         },
         {
-          "title": "Zetwerk Manufactur Yearly results, Financial Summary - The Economic Times",
-          "source": "The Economic Times",
-          "published": "2026-12-24T03:31:33+00:00"
+          "title": "Stocks To Watch: BPCL, DHFL, DLF, Eicher Motors, GAIL, M&M, Mindtree, Nestle, Power Grid, Raymond, Sun Pharma, Wockhardt - NDTV Profit",
+          "source": "NDTV Profit",
+          "published": "2026-12-24T18:13:44+00:00"
         },
         {
-          "title": "Investec raises Cipla share price target by 20%; Here's what will drive growth going forward - CNBC TV18",
-          "source": "CNBC TV18",
-          "published": "2026-12-24T03:24:46+00:00"
+          "title": "INDOCO REMEDIES Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "source": "Equitymaster",
+          "published": "2026-12-24T17:27:46+00:00"
         }
       ],
       "low_conviction": false
